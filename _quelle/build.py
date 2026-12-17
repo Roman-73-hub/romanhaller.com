@@ -43,7 +43,7 @@ T = {
   "z_lead": "Über die Festtage erzähle ich in neun Folgen, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. Vom Loskauf der Bauern 1538 bis zum Nein zur Strasse 1972.",
   "z_text": "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. Erfunden ist nichts. Die erste Folge erscheint am 24. Dezember, die letzte am 6. Januar.",
   "z_cta": "Zur Serie",
-  "z_alt": "Winter am Riffelberg, im Hintergrund das Matterhorn",
+  "z_alt": "Johann Rudolf Dill, Une partie du village de Zermatt, Lithografie um 1856. Schweizerische Nationalbibliothek, Graphische Sammlung",
   "h_origin": "Zwei Orte",
   "origin": [
     "1865 gründete Friedrich Arm in Biglen eine Blattmacherei. Über fünf Generationen wurde daraus ein Hersteller von Tritt- und Musterwebstühlen, bis in die 1980er Jahre. Die Arm AG ist unsere Familienfirma. Nach der Schreinerlehre habe ich dort in der Produktion, im Verkauf und in der Administration gearbeitet.",
@@ -121,7 +121,7 @@ T = {
   "imprint_body": [
     ("Impressum", "Roman Haller<br>3920 Zermatt<br>Schweiz<br><a href=\"mailto:rh@arm.swiss\">rh@arm.swiss</a>"),
     ("Datenschutz", "Diese Website setzt keine Cookies, verwendet keine Analysewerkzeuge und lädt keine Schriften oder Inhalte von Dritten. Sie wird bei GitHub Pages (GitHub Inc., USA) betrieben. Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie die IP-Adresse, um die Seite auszuliefern. Wer mir eine E-Mail schreibt, dessen Angaben verwende ich nur, um zu antworten."),
-    ("Bilder", "Fotos Fabrik Biglen 2014, Hörnlihütte und Grand Hotel Zermatterhof: Gaudenz Danuser. Atelierwohnung Biglen 2015: Marcel Rickli. Übrige Fotos: Roman Haller, Matterhorn Group und Veranstalter der genannten Anlässe."),
+    ("Bilder", "Fotos Fabrik Biglen 2014, Hörnlihütte und Grand Hotel Zermatterhof: Gaudenz Danuser. Atelierwohnung Biglen 2015: Marcel Rickli. Zermatt um 1856: Johann Rudolf Dill, Schweizerische Nationalbibliothek, gemeinfrei. Übrige Fotos: Roman Haller, Matterhorn Group und Veranstalter der genannten Anlässe."),
   ],
   "back": "Zur Startseite",
   "notfound": "Diese Seite gibt es nicht mehr.",
@@ -142,7 +142,7 @@ T = {
   "z_lead": "Over the holidays I am telling, in nine parts, how a poor mountain village in the Valais became a world brand. From the farmers buying their freedom in 1538 to the vote against the road in 1972.",
   "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The English version appears as articles on LinkedIn, from 24 December to 6 January.",
   "z_cta": "Read the series (in German)",
-  "z_alt": "Winter on the Riffelberg, with the Matterhorn",
+  "z_alt": "Johann Rudolf Dill, Une partie du village de Zermatt, lithograph, c. 1856. Swiss National Library, Prints and Drawings",
   "h_origin": "Two places",
   "origin": [
     "In 1865 Friedrich Arm founded a reed-making workshop in Biglen. Over five generations it became a maker of treadle and pattern looms, until the 1980s. Arm AG is our family company. After my apprenticeship as a cabinetmaker I worked there in production, sales and administration.",
@@ -220,7 +220,7 @@ T = {
   "imprint_body": [
     ("Legal notice", "Roman Haller<br>3920 Zermatt<br>Switzerland<br><a href=\"mailto:rh@arm.swiss\">rh@arm.swiss</a>"),
     ("Privacy", "This website sets no cookies, uses no analytics and loads no fonts or content from third parties. It is hosted on GitHub Pages (GitHub Inc., USA). When the site is accessed, GitHub processes technically necessary data such as the IP address in order to deliver it. If you write to me by e-mail, I use your details only to reply."),
-    ("Images", "Photos of the Biglen factory 2014, the Hörnli hut and the Grand Hotel Zermatterhof: Gaudenz Danuser. Studio flat Biglen 2015: Marcel Rickli. Other photos: Roman Haller, Matterhorn Group and the organisers of the events mentioned."),
+    ("Images", "Photos of the Biglen factory 2014, the Hörnli hut and the Grand Hotel Zermatterhof: Gaudenz Danuser. Studio flat Biglen 2015: Marcel Rickli. Zermatt c. 1856: Johann Rudolf Dill, Swiss National Library, public domain. Other photos: Roman Haller, Matterhorn Group and the organisers of the events mentioned."),
   ],
   "back": "Back to the homepage",
   "notfound": "This page no longer exists.",
@@ -313,7 +313,7 @@ def page(t):
 """
     # Zermatt-Serie
     s += f"""<section id="zermatt" class="origin">
-  <figure class="origin-img">{img('riffelberg-winter', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
+  <figure class="origin-img">{img('dill-zermatt', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
   <div class="origin-text"><h2>{t['z_h']}</h2><p>{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="/zermatt/">{t['z_cta']}</a></p></div>
 </section>
 """

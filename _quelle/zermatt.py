@@ -71,7 +71,7 @@ s += foot(1)
 write("/zermatt/", s)
 
 # Folgen
-IMG = {1: ("riffelberg-winter", "Winter am Riffelberg, im Hintergrund das Matterhorn")}
+IMG = {1: ("dill-zermatt", "Johann Rudolf Dill, Une partie du village de Zermatt, Lithografie um 1856. Schweizerische Nationalbibliothek, Graphische Sammlung")}
 for n in done:
     lines = [l.strip() for l in open(os.path.join(SRC, f"folge-{n}.txt"), encoding="utf-8").read().strip().split("\n\n")]
     title, paras = lines[0], lines[1:]
@@ -88,7 +88,8 @@ for n in done:
     s = head(f"Folge {n}: {title} · Zermatt · Roman Haller", desc, f"/zermatt/folge-{n}/", 2)
     s += '<main class="day">\n'
     name, alt = IMG.get(n, ("matterhorn", "Das Matterhorn"))
-    s += f'<figure class="day-img">{img(name, alt, "(min-width: 900px) 42vw, 100vw", 2)}</figure>\n'
+    cap = f'<figcaption class="note">{html.escape(alt)}</figcaption>' if n in IMG else ""
+    s += f'<figure class="day-img">{img(name, alt, "(min-width: 900px) 42vw, 100vw", 2)}{cap}</figure>\n'
     s += f'<article class="day-text"><p class="back"><a href="../">{SERIE}</a>, Folge {n} von 9, {d}</p><h1>{html.escape(title)}</h1>\n'
     s += f'<div class="prose">{body}</div>\n<nav class="day-nav">{prev}<a href="../">Übersicht</a>{nxt}</nav></article>\n</main>\n'
     s += foot(2)

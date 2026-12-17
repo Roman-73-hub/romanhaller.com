@@ -31,7 +31,7 @@ T = {
   "lang": "de-CH", "path": "/", "other": "/en/", "other_label": "EN", "other_name": "English", "navlabel": "Hauptnavigation",
   "title": "Roman Haller · Zermatt",
   "desc": "Roman Haller, Unternehmer in Zermatt. Seit über 25 Jahren in Hotellerie, Tourismus und Immobilien, heute mit ARM – Private Office.",
-  "nav": [("#herkunft", "Herkunft"), ("#arbeiten", "Arbeiten"), ("#werdegang", "Werdegang"), ("#velo", "Velo"), ("#kontakt", "Kontakt")],
+  "nav": [("#zermatt", "Zermatt"), ("#herkunft", "Herkunft"), ("#arbeiten", "Arbeiten"), ("#werdegang", "Werdegang"), ("#velo", "Velo"), ("#kontakt", "Kontakt")],
   "ids": ["herkunft", "arbeiten", "werdegang", "heute", "velo", "kontakt"],
   "hero_l": "Biglen", "hero_r": "Zermatt",
   "hero_alt_l": "Webstuhl in der Fabrik der Arm AG in Biglen, 2014",
@@ -39,6 +39,11 @@ T = {
   "statement": "Ich komme aus Biglen bei Bern, habe Schreiner gelernt und später am IMD in Lausanne den Executive MBA abgeschlossen. Seit Anfang der 1990er Jahre lebe ich in Zermatt und arbeite seit über 25 Jahren in Hotellerie, Tourismus und Immobilien.",
   "statement2": "Heute bringe ich mit meinem Private Office ARM Investoren, Entwickler, Betreiber und Gemeinden zusammen.",
   "portrait_alt": "Porträt Roman Haller",
+  "z_h": "Zermatt. Vom Bauerndorf zur Weltmarke",
+  "z_lead": "Über die Festtage erzähle ich in neun Folgen, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. Vom Loskauf der Bauern 1538 bis zum Nein zur Strasse 1972.",
+  "z_text": "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. Erfunden ist nichts. Die erste Folge erscheint am 24. Dezember, die letzte am 6. Januar.",
+  "z_cta": "Zur Serie",
+  "z_alt": "Winter am Riffelberg, im Hintergrund das Matterhorn",
   "h_origin": "Zwei Orte",
   "origin": [
     "1865 gründete Friedrich Arm in Biglen eine Blattmacherei. Über fünf Generationen wurde daraus ein Hersteller von Tritt- und Musterwebstühlen, bis in die 1980er Jahre. Die Arm AG ist unsere Familienfirma. Nach der Schreinerlehre habe ich dort in der Produktion, im Verkauf und in der Administration gearbeitet.",
@@ -125,7 +130,7 @@ T = {
   "lang": "en", "path": "/en/", "other": "/", "other_label": "DE", "other_name": "Deutsch", "navlabel": "Main navigation",
   "title": "Roman Haller · Zermatt",
   "desc": "Roman Haller, entrepreneur in Zermatt. More than 25 years in hospitality, tourism and real estate, today with ARM – Private Office.",
-  "nav": [("#origins", "Origins"), ("#work", "Work"), ("#career", "Career"), ("#cycling", "Cycling"), ("#contact", "Contact")],
+  "nav": [("#zermatt", "Zermatt"), ("#origins", "Origins"), ("#work", "Work"), ("#career", "Career"), ("#cycling", "Cycling"), ("#contact", "Contact")],
   "ids": ["origins", "work", "career", "today", "cycling", "contact"],
   "hero_l": "Biglen", "hero_r": "Zermatt",
   "hero_alt_l": "Loom in the Arm AG factory in Biglen, 2014",
@@ -133,6 +138,11 @@ T = {
   "statement": "I come from Biglen near Bern, trained as a cabinetmaker and later completed the Executive MBA at IMD in Lausanne. I have lived in Zermatt since the early 1990s and have worked in hospitality, tourism and real estate for more than 25 years.",
   "statement2": "Today, through my private office ARM, I bring together investors, developers, operators and communes.",
   "portrait_alt": "Portrait of Roman Haller",
+  "z_h": "Zermatt. From farming village to world brand",
+  "z_lead": "Over the holidays I am telling, in nine parts, how a poor mountain village in the Valais became a world brand. From the farmers buying their freedom in 1538 to the vote against the road in 1972.",
+  "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The English version appears as articles on LinkedIn, from 24 December to 6 January.",
+  "z_cta": "Read the series (in German)",
+  "z_alt": "Winter on the Riffelberg, with the Matterhorn",
   "h_origin": "Two places",
   "origin": [
     "In 1865 Friedrich Arm founded a reed-making workshop in Biglen. Over five generations it became a maker of treadle and pattern looms, until the 1980s. Arm AG is our family company. After my apprenticeship as a cabinetmaker I worked there in production, sales and administration.",
@@ -299,6 +309,12 @@ def page(t):
   <p class="statement">{t['statement']}</p>
   <p class="statement2">{t['statement2']}</p>
   <figure class="intro-portrait">{img('portrait', t['portrait_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
+</section>
+"""
+    # Zermatt-Serie
+    s += f"""<section id="zermatt" class="origin">
+  <figure class="origin-img">{img('riffelberg-winter', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
+  <div class="origin-text"><h2>{t['z_h']}</h2><p>{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="/zermatt/">{t['z_cta']}</a></p></div>
 </section>
 """
     # Herkunft
@@ -495,6 +511,8 @@ open(OUT + "/sitemap.xml", "w").write(f"""<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>{BASE}/</loc></url>
 <url><loc>{BASE}/en/</loc></url>
 <url><loc>{BASE}/124-paesse/</loc></url>
+<url><loc>{BASE}/zermatt/</loc></url>
+<url><loc>{BASE}/zermatt/folge-1/</loc></url>
 </urlset>
 """)
 print("ok")

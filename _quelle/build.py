@@ -41,7 +41,7 @@ T = {
   "portrait_alt": "Porträt Roman Haller",
   "h_origin": "Zwei Orte",
   "origin": [
-    "1861 gründete Friedrich Arm in Biglen eine Blattmacherei. Über fünf Generationen wurde daraus ein Hersteller von Tritt- und Musterwebstühlen, bis in die 1980er Jahre. Die Arm AG ist unsere Familienfirma. Nach der Schreinerlehre habe ich dort in der Produktion, im Verkauf und in der Administration gearbeitet.",
+    "1865 gründete Friedrich Arm in Biglen eine Blattmacherei. Über fünf Generationen wurde daraus ein Hersteller von Tritt- und Musterwebstühlen, bis in die 1980er Jahre. Die Arm AG ist unsere Familienfirma. Nach der Schreinerlehre habe ich dort in der Produktion, im Verkauf und in der Administration gearbeitet.",
     "Anfang der 1990er Jahre kam ich als Skilehrer nach Zermatt und gründete mit Kollegen die erste private Snowboardschule im Dorf. Geblieben bin ich wegen der Arbeit und der Berge, später wegen meiner Familie.",
     "2014 habe ich die Arm AG übernommen und das Fabrikareal bis 2020 zu Atelierwohnungen umgebaut. Heute ist die Firma mein Private Office in Zermatt. Der Name ist geblieben.",
   ],
@@ -135,7 +135,7 @@ T = {
   "portrait_alt": "Portrait of Roman Haller",
   "h_origin": "Two places",
   "origin": [
-    "In 1861 Friedrich Arm founded a reed-making workshop in Biglen. Over five generations it became a maker of treadle and pattern looms, until the 1980s. Arm AG is our family company. After my apprenticeship as a cabinetmaker I worked there in production, sales and administration.",
+    "In 1865 Friedrich Arm founded a reed-making workshop in Biglen. Over five generations it became a maker of treadle and pattern looms, until the 1980s. Arm AG is our family company. After my apprenticeship as a cabinetmaker I worked there in production, sales and administration.",
     "In the early 1990s I came to Zermatt as a ski instructor and, with friends, founded the first private snowboard school in the village. I stayed for the work and the mountains, and later for my family.",
     "In 2014 I took over Arm AG and by 2020 had converted the factory site into studio apartments. Today the company is my private office in Zermatt. The name has stayed.",
   ],

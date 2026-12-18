@@ -74,7 +74,7 @@ write("/zermatt/", s)
 IMG = {1: ("dill-zermatt", "Johann Rudolf Dill, Une partie du village de Zermatt, Lithografie um 1856. Schweizerische Nationalbibliothek, Graphische Sammlung")}
 for n in done:
     lines = [l.strip() for l in open(os.path.join(SRC, f"folge-{n}.txt"), encoding="utf-8").read().strip().split("\n\n")]
-    title, paras = lines[0], lines[1:]
+    title, paras = lines[0], [l for l in lines[1:] if not l.startswith("[OFFEN")]  # offene Stellen nie veröffentlichen
     d = next(x for x in FOLGEN if x[0] == n)[1]
     body = ""
     for p in paras:

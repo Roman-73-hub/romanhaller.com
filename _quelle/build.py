@@ -518,6 +518,9 @@ open(OUT + "/sitemap.xml", "w").write(f"""<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>{BASE}/zermatt/folge-4/</loc></url>
 <url><loc>{BASE}/zermatt/folge-5/</loc></url>
 <url><loc>{BASE}/zermatt/folge-6/</loc></url>
+<url><loc>{BASE}/zermatt/folge-7/</loc></url>
+<url><loc>{BASE}/zermatt/folge-8/</loc></url>
+<url><loc>{BASE}/zermatt/folge-9/</loc></url>
 </urlset>
 """)
 print("ok")

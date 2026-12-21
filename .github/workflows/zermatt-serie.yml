@@ -1,0 +1,36 @@
+# Schaltet die Zermatt-Serie frei: ab 24.12.2026 jeden Morgen kurz vor 07.00 Uhr (Zürich)
+# den Branch zermatt-serie übernehmen und die Folgen bauen, deren Datum erreicht ist.
+name: Zermatt-Serie freischalten
+on:
+  schedule:
+    - cron: "50 5 * * *"
+    - cron: "5 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: zermatt-serie
+jobs:
+  freischalten:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Branch übernehmen und Folgen bauen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          heute=$(TZ=Europe/Zurich date +%Y%m%d)
+          if [ "$heute" -lt 20261224 ] || [ "$heute" -gt 20270107 ]; then echo "Ausserhalb der Serie ($heute)"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git fetch origin zermatt-serie
+          git merge --no-edit origin/zermatt-serie
+          pip install --quiet pillow
+          python3 _quelle/zermatt.py
+          git add -A
+          git diff --cached --quiet || git commit -m "Zermatt-Serie: Folgen freigeschaltet ($heute)"
+          if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then echo "Nichts Neues"; exit 0; fi
+          git push origin HEAD:main
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages-Build kommt über den Push"

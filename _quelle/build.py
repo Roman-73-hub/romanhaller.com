@@ -42,7 +42,7 @@ T = {
   "z_h": "Zermatt. Vom Bauerndorf zur Weltmarke",
   "z_lead": "Über die Festtage erzähle ich in neun Folgen, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. Vom Loskauf der Bauern 1538 bis zum Nein zur Strasse 1972.",
   "z_text": "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. Erfunden ist nichts. Die erste Folge erscheint am 24. Dezember, die letzte am 6. Januar.",
-  "z_cta": "Zur Serie",
+  "z_cta": "Zur Serie", "z_href": "/zermatt/",
   "z_alt": "Johann Rudolf Dill, Une partie du village de Zermatt, Lithografie um 1856. Schweizerische Nationalbibliothek, Graphische Sammlung",
   "h_origin": "Zwei Orte",
   "origin": [
@@ -140,8 +140,8 @@ T = {
   "portrait_alt": "Portrait of Roman Haller",
   "z_h": "Zermatt. From farming village to world brand",
   "z_lead": "Over the holidays I am telling, in nine parts, how a poor mountain village in the Valais became a world brand. From the farmers buying their freedom in 1538 to the vote against the road in 1972.",
-  "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The English version appears as articles on LinkedIn, from 24 December to 6 January.",
-  "z_cta": "Read the series (in German)",
+  "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The first part appears on 24 December, the last on 6 January.",
+  "z_cta": "Read the series", "z_href": "/en/zermatt/",
   "z_alt": "Johann Rudolf Dill, Une partie du village de Zermatt, lithograph, c. 1856. Swiss National Library, Prints and Drawings",
   "h_origin": "Two places",
   "origin": [
@@ -314,7 +314,7 @@ def page(t):
     # Zermatt-Serie
     s += f"""<section id="zermatt" class="origin">
   <figure class="origin-img">{img('dill-zermatt', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
-  <div class="origin-text"><h2>{t['z_h']}</h2><p>{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="/zermatt/">{t['z_cta']}</a></p></div>
+  <div class="origin-text"><h2>{t['z_h']}</h2><p>{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="{t['z_href']}">{t['z_cta']}</a></p></div>
 </section>
 """
     # Herkunft
@@ -511,16 +511,9 @@ open(OUT + "/sitemap.xml", "w").write(f"""<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>{BASE}/</loc></url>
 <url><loc>{BASE}/en/</loc></url>
 <url><loc>{BASE}/124-paesse/</loc></url>
-<url><loc>{BASE}/zermatt/</loc></url>
-<url><loc>{BASE}/zermatt/folge-1/</loc></url>
-<url><loc>{BASE}/zermatt/folge-2/</loc></url>
-<url><loc>{BASE}/zermatt/folge-3/</loc></url>
-<url><loc>{BASE}/zermatt/folge-4/</loc></url>
-<url><loc>{BASE}/zermatt/folge-5/</loc></url>
-<url><loc>{BASE}/zermatt/folge-6/</loc></url>
-<url><loc>{BASE}/zermatt/folge-7/</loc></url>
-<url><loc>{BASE}/zermatt/folge-8/</loc></url>
-<url><loc>{BASE}/zermatt/folge-9/</loc></url>
 </urlset>
 """)
+# Zermatt-Serie: Seiten und Sitemap-Einträge je nach Erscheinungsdatum
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "zermatt.py")], check=True)
 print("ok")

@@ -19,7 +19,7 @@ FOLGEN = [  # Nummer, Datum, Titel DE, Titel EN
     (2, "2026-12-26", "Drei Betten", "Three beds"),
     (3, "2026-12-28", "Der 14. Juli 1865", "14 July 1865"),
     (4, "2026-12-30", "Der Aussenseiter", "The outsider"),
-    (5, "2027-01-02", "Schienen, Licht und eine verdorbene Aussicht", "Rails, light and a ruined view"),
+    (5, "2027-01-02", "Licht für Weihnachten", "Light for Christmas"),
     (6, "2027-01-03", "Fünfzig Schlitten", "Fifty sledges"),
     (7, "2027-01-04", "Die Italiener auf dem Gletscher", "The Italians on the glacier"),
     (8, "2027-01-05", "Das Wasser", "The water"),

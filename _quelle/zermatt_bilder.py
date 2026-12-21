@@ -9,4 +9,7 @@ BILDER = {
     8: ("zermatt-8",
         "Die Gornerschlucht bei Zermatt, Photochrom um 1890–1900. Library of Congress, gemeinfrei",
         "The Gorner Gorge near Zermatt, photochrom, c. 1890–1900. Library of Congress, public domain"),
+    9: ("zermatt-9",
+        "Der Bahnhof Zermatt um 1900. Fotograf unbekannt, gemeinfrei",
+        "Zermatt railway station, c. 1900. Unknown photographer, public domain"),
 }

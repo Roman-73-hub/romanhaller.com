@@ -69,6 +69,9 @@ p{margin:0 0 1em}
 .origin-text{grid-column:9/13}
 .origin-text h2{font-size:var(--t-h1);letter-spacing:-.025em;line-height:1;margin-bottom:clamp(32px,4vw,56px)}
 .origin-text p{font-size:var(--t-body);line-height:1.7;max-width:32em}
+.z-origin .origin-text{grid-column:8/13;padding-left:clamp(0px,2.5vw,40px)}
+.z-origin .origin-text h2{font-size:clamp(2.1rem,1.5rem + 2.2vw,3.5rem);line-height:1.08;letter-spacing:-.02em;text-wrap:balance;hyphens:manual}
+.z-origin .origin-text p.z-origin-lead{font-size:clamp(1.12rem,1.05rem + .4vw,1.35rem);line-height:1.55;color:#1f1f1f;font-weight:400}
 
 /* Arbeiten */
 .works{padding:0 var(--gut) var(--space)}

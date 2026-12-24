@@ -9,7 +9,7 @@ BASE = "https://www.romanhaller.com"
 DIARY = os.environ.get("DIARY", os.path.join(HERE, "tagebuch.json"))
 if not os.path.exists(DIARY):
     DIARY = "/home/claude/diary/tagebuch.json"
-CSS_V = "33"
+CSS_V = "34"
 
 def size(name, w):
     return Image.open(f"{OUT}/img/{name}-{w}.jpg").size
@@ -312,9 +312,9 @@ def page(t):
 </section>
 """
     # Zermatt-Serie
-    s += f"""<section id="zermatt" class="origin">
+    s += f"""<section id="zermatt" class="origin z-origin">
   <figure class="origin-img">{img('dill-zermatt', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
-  <div class="origin-text"><h2>{t['z_h']}</h2><p>{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="{t['z_href']}">{t['z_cta']}</a></p></div>
+  <div class="origin-text"><h2>{t['z_h']}</h2><p class="z-origin-lead">{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="{t['z_href']}">{t['z_cta']}</a></p></div>
 </section>
 """
     # Herkunft

@@ -39,7 +39,7 @@ T = {
   "statement": "Ich komme aus Biglen bei Bern, habe Schreiner gelernt und später am IMD in Lausanne den Executive MBA abgeschlossen. Seit Anfang der 1990er Jahre lebe ich in Zermatt und arbeite seit über 25 Jahren in Hotellerie, Tourismus und Immobilien.",
   "statement2": "Heute bringe ich mit meinem Private Office ARM Investoren, Entwickler, Betreiber und Gemeinden zusammen.",
   "portrait_alt": "Porträt Roman Haller",
-  "z_h": "Zermatt. Vom Bauerndorf zur Weltmarke",
+  "z_h": "Zermatt", "z_sub": "Vom Bauerndorf zur Weltmarke",
   "z_lead": "Über die Festtage erzähle ich in neun Folgen, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. Vom Loskauf der Bauern 1538 bis zum Nein zur Strasse 1972.",
   "z_text": "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. Erfunden ist nichts. Die erste Folge erscheint am 24. Dezember, die letzte am 6. Januar.",
   "z_cta": "Zur Serie", "z_href": "/zermatt/",
@@ -138,7 +138,7 @@ T = {
   "statement": "I come from Biglen near Bern, trained as a cabinetmaker and later completed the Executive MBA at IMD in Lausanne. I have lived in Zermatt since the early 1990s and have worked in hospitality, tourism and real estate for more than 25 years.",
   "statement2": "Today, through my private office ARM, I bring together investors, developers, operators and communes.",
   "portrait_alt": "Portrait of Roman Haller",
-  "z_h": "Zermatt. From farming village to world brand",
+  "z_h": "Zermatt", "z_sub": "From farming village to world brand",
   "z_lead": "Over the holidays I am telling, in nine parts, how a poor mountain village in the Valais became a world brand. From the farmers buying their freedom in 1538 to the vote against the road in 1972.",
   "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The first part appears on 24 December, the last on 6 January.",
   "z_cta": "Read the series", "z_href": "/en/zermatt/",
@@ -314,7 +314,7 @@ def page(t):
     # Zermatt-Serie
     s += f"""<section id="zermatt" class="origin z-origin">
   <figure class="origin-img">{img('dill-zermatt', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
-  <div class="origin-text"><h2>{t['z_h']}</h2><p class="z-origin-lead">{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="{t['z_href']}">{t['z_cta']}</a></p></div>
+  <div class="origin-text"><h2>{t['z_h']}</h2><p class="z-sub">{t['z_sub']}</p><p class="z-origin-lead">{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="{t['z_href']}">{t['z_cta']}</a></p></div>
 </section>
 """
     # Herkunft

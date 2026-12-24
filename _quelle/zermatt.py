@@ -168,13 +168,14 @@ def build(done):
             else:
                 items += f'<li><span class="year">{datum(d, lang)}</span><span class="cv-what"><strong>{L["folge"]} {n}: {html.escape(t)}</strong>{L["folgt"]} {datum(d, lang)}</span></li>'
         s = head(lang, f'{L["serie"]} · Roman Haller', L["desc"], seite(lang), seite(other), 1 if lang == "de" else 2)
-        s += '<main class="diary">\n<section class="diary-hero">'
+        s += '<main class="diary">\n'
         home = "/" if lang == "de" else "/en/"
-        s += f'<p class="back"><a href="{home}">Roman Haller</a></p><h1>{L["serie"]}</h1><p class="velo-lead z-lead">{L["intro"]}</p>'
-        s += f'<p class="note">{L["hinweis"].format(andere=seite(other))}</p></section>\n'
+        h1, sub = L["serie"].split(". ", 1)
         hb = ("Anton Reckziegel, Plakat für die Bahnen Visp–Zermatt und Zermatt–Gornergrat und die Hotels Seiler, 1898 (Ausschnitt)" if lang == "de"
               else "Anton Reckziegel, poster for the Visp–Zermatt and Zermatt–Gornergrat railways and the Seiler hotels, 1898 (detail)")
-        s += f'<figure class="z-hero-img">{img("zermatt-reckziegel", hb, "(min-width: 900px) 60vw, 100vw", 1 if lang == "de" else 2)}<figcaption class="note">{html.escape(hb)}</figcaption></figure>\n'
+        s += f'<section class="origin z-origin z-serie-hero"><figure class="origin-img">{img("zermatt-reckziegel", hb, "(min-width: 900px) 55vw, 100vw", 1 if lang == "de" else 2)}<figcaption>{html.escape(hb)}</figcaption></figure>'
+        s += f'<div class="origin-text"><p class="back"><a href="{home}">Roman Haller</a></p><h1>{html.escape(h1)}</h1><p class="z-sub">{html.escape(sub)}</p><p class="z-origin-lead">{L["intro"]}</p>'
+        s += f'<p class="note">{L["hinweis"].format(andere=seite(other))}</p></div></section>\n'
         s += f'<section class="cv-sec"><h2 class="sec-h">{L["liste"]}</h2><ol class="cv">{items}</ol></section>\n</main>\n'
         s += foot(lang, 1 if lang == "de" else 2)
         write(seite(lang), s)

@@ -9,7 +9,7 @@ BASE = "https://www.romanhaller.com"
 DIARY = os.environ.get("DIARY", os.path.join(HERE, "tagebuch.json"))
 if not os.path.exists(DIARY):
     DIARY = "/home/claude/diary/tagebuch.json"
-CSS_V = "34"
+CSS_V = "35"
 
 def size(name, w):
     return Image.open(f"{OUT}/img/{name}-{w}.jpg").size

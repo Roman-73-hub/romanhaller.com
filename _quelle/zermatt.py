@@ -170,7 +170,7 @@ def build(done):
         s = head(lang, f'{L["serie"]} · Roman Haller', L["desc"], seite(lang), seite(other), 1 if lang == "de" else 2)
         s += '<main class="diary">\n<section class="diary-hero">'
         home = "/" if lang == "de" else "/en/"
-        s += f'<p class="back"><a href="{home}">Roman Haller</a></p><h1>{L["serie"]}</h1><p class="velo-lead">{L["intro"]}</p>'
+        s += f'<p class="back"><a href="{home}">Roman Haller</a></p><h1>{L["serie"]}</h1><p class="velo-lead z-lead">{L["intro"]}</p>'
         s += f'<p class="note">{L["hinweis"].format(andere=seite(other))}</p></section>\n'
         s += f'<section class="cv-sec"><h2 class="sec-h">{L["liste"]}</h2><ol class="cv">{items}</ol></section>\n</main>\n'
         s += foot(lang, 1 if lang == "de" else 2)

@@ -152,6 +152,7 @@ p{margin:0 0 1em}
 .diary-hero{padding:clamp(56px,8vw,120px) var(--gut) var(--space)}
 .diary-hero h1{font-size:var(--t-h1);letter-spacing:-.025em;line-height:1.02;margin:0 0 48px;max-width:11em}
 .diary-hero .velo-lead{max-width:30em;font-size:var(--t-lead2)}
+.velo-lead.z-lead{font-weight:400;font-size:clamp(1.12rem,1.05rem + .45vw,1.4rem);line-height:1.55;max-width:32em;color:#1f1f1f;letter-spacing:0}
 .back{font-size:var(--t-meta);color:var(--granite);margin-bottom:28px}
 .note{font-size:var(--t-meta);color:var(--granite);max-width:44em;margin-top:24px}
 .days-sec{padding:0 var(--gut) var(--space)}

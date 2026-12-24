@@ -31,7 +31,7 @@ T = {
   "lang": "de-CH", "path": "/", "other": "/en/", "other_label": "EN", "other_name": "English", "navlabel": "Hauptnavigation",
   "title": "Roman Haller · Zermatt",
   "desc": "Roman Haller, Unternehmer in Zermatt. Seit über 25 Jahren in Hotellerie, Tourismus und Immobilien, heute mit ARM – Private Office.",
-  "nav": [("#herkunft", "Herkunft"), ("#arbeiten", "Arbeiten"), ("#werdegang", "Werdegang"), ("#velo", "Velo"), ("#kontakt", "Kontakt")],
+  "nav": [("#zermatt", "Zermatt"), ("#herkunft", "Herkunft"), ("#arbeiten", "Arbeiten"), ("#werdegang", "Werdegang"), ("#velo", "Velo"), ("#kontakt", "Kontakt")],
   "ids": ["herkunft", "arbeiten", "werdegang", "heute", "velo", "kontakt"],
   "hero_l": "Biglen", "hero_r": "Zermatt",
   "hero_alt_l": "Webstuhl in der Fabrik der Arm AG in Biglen, 2014",
@@ -39,9 +39,14 @@ T = {
   "statement": "Ich komme aus Biglen bei Bern, habe Schreiner gelernt und später am IMD in Lausanne den Executive MBA abgeschlossen. Seit Anfang der 1990er Jahre lebe ich in Zermatt und arbeite seit über 25 Jahren in Hotellerie, Tourismus und Immobilien.",
   "statement2": "Heute bringe ich mit meinem Private Office ARM Investoren, Entwickler, Betreiber und Gemeinden zusammen.",
   "portrait_alt": "Porträt Roman Haller",
+  "z_h": "Zermatt. Vom Bauerndorf zur Weltmarke",
+  "z_lead": "Über die Festtage erzähle ich in neun Folgen, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. Vom Loskauf der Bauern 1538 bis zum Nein zur Strasse 1972.",
+  "z_text": "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. Erfunden ist nichts. Die erste Folge erscheint am 24. Dezember, die letzte am 6. Januar.",
+  "z_cta": "Zur Serie", "z_href": "/zermatt/",
+  "z_alt": "Johann Rudolf Dill, Une partie du village de Zermatt, Lithografie um 1856. Schweizerische Nationalbibliothek, Graphische Sammlung",
   "h_origin": "Zwei Orte",
   "origin": [
-    "1861 gründete Friedrich Arm in Biglen eine Blattmacherei. Über fünf Generationen wurde daraus ein Hersteller von Tritt- und Musterwebstühlen, bis in die 1980er Jahre. Die Arm AG ist unsere Familienfirma. Nach der Schreinerlehre habe ich dort in der Produktion, im Verkauf und in der Administration gearbeitet.",
+    "1865 gründete Friedrich Arm in Biglen eine Blattmacherei. Über fünf Generationen wurde daraus ein Hersteller von Tritt- und Musterwebstühlen, bis in die 1980er Jahre. Die Arm AG ist unsere Familienfirma. Nach der Schreinerlehre habe ich dort in der Produktion, im Verkauf und in der Administration gearbeitet.",
     "Anfang der 1990er Jahre kam ich als Skilehrer nach Zermatt und gründete mit Kollegen die erste private Snowboardschule im Dorf. Geblieben bin ich wegen der Arbeit und der Berge, später wegen meiner Familie.",
     "2014 habe ich die Arm AG übernommen und das Fabrikareal bis 2020 zu Atelierwohnungen umgebaut. Heute ist die Firma mein Private Office in Zermatt. Der Name ist geblieben.",
   ],
@@ -116,7 +121,7 @@ T = {
   "imprint_body": [
     ("Impressum", "Roman Haller<br>3920 Zermatt<br>Schweiz<br><a href=\"mailto:rh@arm.swiss\">rh@arm.swiss</a>"),
     ("Datenschutz", "Diese Website setzt keine Cookies, verwendet keine Analysewerkzeuge und lädt keine Schriften oder Inhalte von Dritten. Sie wird bei GitHub Pages (GitHub Inc., USA) betrieben. Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie die IP-Adresse, um die Seite auszuliefern. Wer mir eine E-Mail schreibt, dessen Angaben verwende ich nur, um zu antworten."),
-    ("Bilder", "Fotos Fabrik Biglen 2014, Hörnlihütte und Grand Hotel Zermatterhof: Gaudenz Danuser. Atelierwohnung Biglen 2015: Marcel Rickli. Übrige Fotos: Roman Haller, Matterhorn Group und Veranstalter der genannten Anlässe."),
+    ("Bilder", "Fotos Fabrik Biglen 2014, Hörnlihütte und Grand Hotel Zermatterhof: Gaudenz Danuser. Atelierwohnung Biglen 2015: Marcel Rickli. Zermatt um 1856: Johann Rudolf Dill, Schweizerische Nationalbibliothek, gemeinfrei. Übrige Fotos: Roman Haller, Matterhorn Group und Veranstalter der genannten Anlässe."),
   ],
   "back": "Zur Startseite",
   "notfound": "Diese Seite gibt es nicht mehr.",
@@ -125,7 +130,7 @@ T = {
   "lang": "en", "path": "/en/", "other": "/", "other_label": "DE", "other_name": "Deutsch", "navlabel": "Main navigation",
   "title": "Roman Haller · Zermatt",
   "desc": "Roman Haller, entrepreneur in Zermatt. More than 25 years in hospitality, tourism and real estate, today with ARM – Private Office.",
-  "nav": [("#origins", "Origins"), ("#work", "Work"), ("#career", "Career"), ("#cycling", "Cycling"), ("#contact", "Contact")],
+  "nav": [("#zermatt", "Zermatt"), ("#origins", "Origins"), ("#work", "Work"), ("#career", "Career"), ("#cycling", "Cycling"), ("#contact", "Contact")],
   "ids": ["origins", "work", "career", "today", "cycling", "contact"],
   "hero_l": "Biglen", "hero_r": "Zermatt",
   "hero_alt_l": "Loom in the Arm AG factory in Biglen, 2014",
@@ -133,9 +138,14 @@ T = {
   "statement": "I come from Biglen near Bern, trained as a cabinetmaker and later completed the Executive MBA at IMD in Lausanne. I have lived in Zermatt since the early 1990s and have worked in hospitality, tourism and real estate for more than 25 years.",
   "statement2": "Today, through my private office ARM, I bring together investors, developers, operators and communes.",
   "portrait_alt": "Portrait of Roman Haller",
+  "z_h": "Zermatt. From farming village to world brand",
+  "z_lead": "Over the holidays I am telling, in nine parts, how a poor mountain village in the Valais became a world brand. From the farmers buying their freedom in 1538 to the vote against the road in 1972.",
+  "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The first part appears on 24 December, the last on 6 January.",
+  "z_cta": "Read the series", "z_href": "/en/zermatt/",
+  "z_alt": "Johann Rudolf Dill, Une partie du village de Zermatt, lithograph, c. 1856. Swiss National Library, Prints and Drawings",
   "h_origin": "Two places",
   "origin": [
-    "In 1861 Friedrich Arm founded a reed-making workshop in Biglen. Over five generations it became a maker of treadle and pattern looms, until the 1980s. Arm AG is our family company. After my apprenticeship as a cabinetmaker I worked there in production, sales and administration.",
+    "In 1865 Friedrich Arm founded a reed-making workshop in Biglen. Over five generations it became a maker of treadle and pattern looms, until the 1980s. Arm AG is our family company. After my apprenticeship as a cabinetmaker I worked there in production, sales and administration.",
     "In the early 1990s I came to Zermatt as a ski instructor and, with friends, founded the first private snowboard school in the village. I stayed for the work and the mountains, and later for my family.",
     "In 2014 I took over Arm AG and by 2020 had converted the factory site into studio apartments. Today the company is my private office in Zermatt. The name has stayed.",
   ],
@@ -210,7 +220,7 @@ T = {
   "imprint_body": [
     ("Legal notice", "Roman Haller<br>3920 Zermatt<br>Switzerland<br><a href=\"mailto:rh@arm.swiss\">rh@arm.swiss</a>"),
     ("Privacy", "This website sets no cookies, uses no analytics and loads no fonts or content from third parties. It is hosted on GitHub Pages (GitHub Inc., USA). When the site is accessed, GitHub processes technically necessary data such as the IP address in order to deliver it. If you write to me by e-mail, I use your details only to reply."),
-    ("Images", "Photos of the Biglen factory 2014, the Hörnli hut and the Grand Hotel Zermatterhof: Gaudenz Danuser. Studio flat Biglen 2015: Marcel Rickli. Other photos: Roman Haller, Matterhorn Group and the organisers of the events mentioned."),
+    ("Images", "Photos of the Biglen factory 2014, the Hörnli hut and the Grand Hotel Zermatterhof: Gaudenz Danuser. Studio flat Biglen 2015: Marcel Rickli. Zermatt c. 1856: Johann Rudolf Dill, Swiss National Library, public domain. Other photos: Roman Haller, Matterhorn Group and the organisers of the events mentioned."),
   ],
   "back": "Back to the homepage",
   "notfound": "This page no longer exists.",
@@ -299,6 +309,12 @@ def page(t):
   <p class="statement">{t['statement']}</p>
   <p class="statement2">{t['statement2']}</p>
   <figure class="intro-portrait">{img('portrait', t['portrait_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
+</section>
+"""
+    # Zermatt-Serie
+    s += f"""<section id="zermatt" class="origin">
+  <figure class="origin-img">{img('dill-zermatt', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
+  <div class="origin-text"><h2>{t['z_h']}</h2><p>{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="{t['z_href']}">{t['z_cta']}</a></p></div>
 </section>
 """
     # Herkunft
@@ -497,4 +513,7 @@ open(OUT + "/sitemap.xml", "w").write(f"""<?xml version="1.0" encoding="UTF-8"?>
 <url><loc>{BASE}/124-paesse/</loc></url>
 </urlset>
 """)
+# Zermatt-Serie: Seiten und Sitemap-Einträge je nach Erscheinungsdatum
+import subprocess, sys
+subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)), "zermatt.py")], check=True)
 print("ok")

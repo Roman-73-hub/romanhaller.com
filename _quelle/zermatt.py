@@ -172,6 +172,9 @@ def build(done):
         home = "/" if lang == "de" else "/en/"
         s += f'<p class="back"><a href="{home}">Roman Haller</a></p><h1>{L["serie"]}</h1><p class="velo-lead z-lead">{L["intro"]}</p>'
         s += f'<p class="note">{L["hinweis"].format(andere=seite(other))}</p></section>\n'
+        hb = ("Anton Reckziegel, Plakat für die Bahnen Visp–Zermatt und Zermatt–Gornergrat und die Hotels Seiler, 1898 (Ausschnitt)" if lang == "de"
+              else "Anton Reckziegel, poster for the Visp–Zermatt and Zermatt–Gornergrat railways and the Seiler hotels, 1898 (detail)")
+        s += f'<figure class="z-hero-img">{img("zermatt-reckziegel", hb, "(min-width: 900px) 60vw, 100vw", 1 if lang == "de" else 2)}<figcaption class="note">{html.escape(hb)}</figcaption></figure>\n'
         s += f'<section class="cv-sec"><h2 class="sec-h">{L["liste"]}</h2><ol class="cv">{items}</ol></section>\n</main>\n'
         s += foot(lang, 1 if lang == "de" else 2)
         write(seite(lang), s)

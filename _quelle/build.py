@@ -9,7 +9,7 @@ BASE = "https://www.romanhaller.com"
 DIARY = os.environ.get("DIARY", os.path.join(HERE, "tagebuch.json"))
 if not os.path.exists(DIARY):
     DIARY = "/home/claude/diary/tagebuch.json"
-CSS_V = "35"
+CSS_V = "36"
 
 def size(name, w):
     return Image.open(f"{OUT}/img/{name}-{w}.jpg").size
@@ -43,7 +43,7 @@ T = {
   "z_lead": "Über die Festtage erzähle ich in neun Folgen, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. Vom Loskauf der Bauern 1538 bis zum Nein zur Strasse 1972.",
   "z_text": "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. Erfunden ist nichts. Die erste Folge erscheint am 24. Dezember, die letzte am 6. Januar.",
   "z_cta": "Zur Serie", "z_href": "/zermatt/",
-  "z_alt": "Johann Rudolf Dill, Une partie du village de Zermatt, Lithografie um 1856. Schweizerische Nationalbibliothek, Graphische Sammlung",
+  "z_alt": "Anton Reckziegel, Plakat für die Bahnen Visp–Zermatt und Zermatt–Gornergrat und die Hotels Seiler, 1898 (Ausschnitt)",
   "h_origin": "Zwei Orte",
   "origin": [
     "1865 gründete Friedrich Arm in Biglen eine Blattmacherei. Über fünf Generationen wurde daraus ein Hersteller von Tritt- und Musterwebstühlen, bis in die 1980er Jahre. Die Arm AG ist unsere Familienfirma. Nach der Schreinerlehre habe ich dort in der Produktion, im Verkauf und in der Administration gearbeitet.",
@@ -142,7 +142,7 @@ T = {
   "z_lead": "Over the holidays I am telling, in nine parts, how a poor mountain village in the Valais became a world brand. From the farmers buying their freedom in 1538 to the vote against the road in 1972.",
   "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The first part appears on 24 December, the last on 6 January.",
   "z_cta": "Read the series", "z_href": "/en/zermatt/",
-  "z_alt": "Johann Rudolf Dill, Une partie du village de Zermatt, lithograph, c. 1856. Swiss National Library, Prints and Drawings",
+  "z_alt": "Anton Reckziegel, poster for the Visp–Zermatt and Zermatt–Gornergrat railways and the Seiler hotels, 1898 (detail)",
   "h_origin": "Two places",
   "origin": [
     "In 1865 Friedrich Arm founded a reed-making workshop in Biglen. Over five generations it became a maker of treadle and pattern looms, until the 1980s. Arm AG is our family company. After my apprenticeship as a cabinetmaker I worked there in production, sales and administration.",
@@ -313,7 +313,7 @@ def page(t):
 """
     # Zermatt-Serie
     s += f"""<section id="zermatt" class="origin z-origin">
-  <figure class="origin-img">{img('dill-zermatt', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
+  <figure class="origin-img">{img('zermatt-reckziegel', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}<figcaption>{t['z_alt']}</figcaption></figure>
   <div class="origin-text"><h2>{t['z_h']}</h2><p class="z-sub">{t['z_sub']}</p><p class="z-origin-lead">{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="{t['z_href']}">{t['z_cta']}</a></p></div>
 </section>
 """

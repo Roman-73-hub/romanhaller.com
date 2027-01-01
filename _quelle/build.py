@@ -54,8 +54,10 @@ T = {
   "h_work": "Arbeiten",
   "work": [
     {"y": "2015–2020", "t": "Fabrikareal Biglen",
-     "d": "Umnutzung der früheren Webstuhlfabrik: 3’000 m³ zu Atelierwohnungen, Volumen CHF 8 Mio. Als Eigentümer war ich verantwortlich für Business- und Finanzplan, Architekturkonzept, Kosten, Termine und Qualität. Mit der Zeitschrift Hochparterre haben wir den Umbau mit Anlässen vor Ort begleitet. Die Liegenschaft ist verkauft.",
+     "d": "Umnutzung der früheren Webstuhlfabrik: 3’000 m³ zu Atelierwohnungen, Volumen CHF 8 Mio. Als Eigentümer war ich verantwortlich für Business- und Finanzplan, Architekturkonzept, Kosten, Termine und Qualität. Die Liegenschaft ist verkauft.",
      "imgs": [("fabrikhalle", "Fabrikhalle vor dem Umbau, 2014. Foto: Gaudenz Danuser"), ("biglen-kueche", "Atelierwohnung mit Küche nach dem Umbau, 2015. Foto: Marcel Rickli")], "layout": "pair"},
+    {'y': '2015', 't': 'Zuhause bei Atelier Arm', 'd': 'Drei Gesprächsabende über Textil, Design und Innenarchitektur in der alten Fabrikhalle, zusammen mit der Zeitschrift Hochparterre. Gastgeber waren Lilia Glanzmann von Hochparterre und ich. Zu Gast: Jörg Boner, Eliane Ernst, Iria Degen, Martin Leuthold, Annette Douglas und Rolf Nöthiger.</p><p><a class="btn" href="https://www.atelierarm.ch/zuhause-bei-atelier-arm" rel="noopener">Die drei Abende im Film</a>', 'imgs': [('atelier-talk', 'Bühne in der Fabrikhalle vor dem dritten Abend, 11. Februar 2015')], 'layout': 'wide'},
+    {'y': '2019–2020', 't': 'Das Silo', 'd': 'Umbau des alten Holzspänesilos hinter der Fabrik zu einer Turmwohnung. Grundfläche rund fünf mal sechs Meter, drei Geschosse, Dachterrasse auf über elf Metern Höhe. Beton, zugemauerte Öffnungen und Leitungen sind sichtbar geblieben. Ich war Bauherr, Architekten waren ANS Architekten.', 'imgs': [('silo', 'Das Silo nach dem Umbau, Juni 2020, rechts die frühere Fabrik. Foto: Martin Zettel'), ('silo-vorher', 'Das Silo vor dem Umbau, 2015. Foto: Gaudenz Danuser'), ('silo-innen', 'Küche und Wohnraum im Erdgeschoss des Silos, 2020. Foto: Martin Zettel')], 'layout': 'trio', 'pos': '40% 15%'},
     {"y": "2008–2021", "t": "3100 Kulmhotel Gornergrat",
      "d": "Relaunch und Neupositionierung des höchstgelegenen Hotels der Schweizer Alpen: Marketing- und Verkaufsstrategie, Online-Vertrieb und Verkaufsreisen nach Europa, Nordamerika und Asien. Von 2014 bis 2020 sass ich zudem im Verwaltungsrat der Gornergrat Experience AG, dem Joint Venture von BVZ Gruppe und Matterhorn Group.",
      "imgs": [("kulm-abend", "3100 Kulmhotel Gornergrat in der Abenddämmerung. Foto: Gaudenz Danuser")], "layout": "wide"},
@@ -121,7 +123,7 @@ T = {
   "imprint_body": [
     ("Impressum", "Roman Haller<br>3920 Zermatt<br>Schweiz<br><a href=\"mailto:rh@arm.swiss\">rh@arm.swiss</a>"),
     ("Datenschutz", "Diese Website setzt keine Cookies, verwendet keine Analysewerkzeuge und lädt keine Schriften oder Inhalte von Dritten. Sie wird bei GitHub Pages (GitHub Inc., USA) betrieben. Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie die IP-Adresse, um die Seite auszuliefern. Wer mir eine E-Mail schreibt, dessen Angaben verwende ich nur, um zu antworten."),
-    ("Bilder", "Fotos Fabrik Biglen 2014, Hörnlihütte, 3100 Kulmhotel Gornergrat, Grand Hotel Zermatterhof und Riffelberg: Gaudenz Danuser. Atelierwohnung Biglen 2015: Marcel Rickli. Zermatt um 1856: Johann Rudolf Dill, Schweizerische Nationalbibliothek, gemeinfrei. Übrige Fotos: Roman Haller, Matterhorn Group und Veranstalter der genannten Anlässe."),
+    ("Bilder", "Fotos Fabrik Biglen 2014, Hörnlihütte, 3100 Kulmhotel Gornergrat, Grand Hotel Zermatterhof und Riffelberg: Gaudenz Danuser. Atelierwohnung Biglen 2015: Marcel Rickli. Silo Biglen 2020: Martin Zettel. Zermatt um 1856: Johann Rudolf Dill, Schweizerische Nationalbibliothek, gemeinfrei. Übrige Fotos: Roman Haller, Matterhorn Group und Veranstalter der genannten Anlässe."),
   ],
   "back": "Zur Startseite",
   "notfound": "Diese Seite gibt es nicht mehr.",
@@ -153,8 +155,10 @@ T = {
   "h_work": "Work",
   "work": [
     {"y": "2015–2020", "t": "Biglen factory site",
-     "d": "Conversion of the former loom factory: 3,000 m³ into studio apartments, volume CHF 8m. As owner I was responsible for the business and financial plan, the architectural concept, cost, schedule and quality. Together with the architecture magazine Hochparterre we accompanied the conversion with events on site. The property has been sold.",
+     "d": "Conversion of the former loom factory: 3,000 m³ into studio apartments, volume CHF 8m. As owner I was responsible for the business and financial plan, the architectural concept, cost, schedule and quality. The property has been sold.",
      "imgs": [("fabrikhalle", "Factory hall before the conversion, 2014. Photo: Gaudenz Danuser"), ("biglen-kueche", "Studio flat with kitchen after the conversion, 2015. Photo: Marcel Rickli")], "layout": "pair"},
+    {'y': '2015', 't': 'Zuhause bei Atelier Arm', 'd': 'Three evenings of talks on textiles, design and interiors in the old factory hall, together with the architecture magazine Hochparterre. The hosts were Lilia Glanzmann of Hochparterre and myself. Our guests: Jörg Boner, Eliane Ernst, Iria Degen, Martin Leuthold, Annette Douglas and Rolf Nöthiger.</p><p><a class="btn" href="https://www.atelierarm.ch/zuhause-bei-atelier-arm" rel="noopener">The three evenings on film (in German)</a>', 'imgs': [('atelier-talk', 'The stage in the factory hall before the third evening, 11 February 2015')], 'layout': 'wide'},
+    {'y': '2019–2020', 't': 'The Silo', 'd': 'Conversion of the old wood-chip silo behind the factory into a tower home. A footprint of about five by six metres, three floors and a roof terrace more than eleven metres up. Concrete, walled-up openings and pipework were left visible. I was the client, the architects were ANS Architekten.', 'imgs': [('silo', 'The Silo after the conversion, June 2020, with the former factory on the right. Photo: Martin Zettel'), ('silo-vorher', 'The Silo before the conversion, 2015. Photo: Gaudenz Danuser'), ('silo-innen', 'Kitchen and living space on the ground floor of the Silo, 2020. Photo: Martin Zettel')], 'layout': 'trio', 'pos': '40% 15%'},
     {"y": "2008–2021", "t": "3100 Kulmhotel Gornergrat",
      "d": "Relaunch and repositioning of the highest hotel in the Swiss Alps: marketing and sales strategy, online distribution and sales trips to Europe, North America and Asia. From 2014 to 2020 I also sat on the board of Gornergrat Experience AG, the joint venture of BVZ Group and Matterhorn Group.",
      "imgs": [("kulm-abend", "3100 Kulmhotel Gornergrat at dusk. Photo: Gaudenz Danuser")], "layout": "wide"},
@@ -220,7 +224,7 @@ T = {
   "imprint_body": [
     ("Legal notice", "Roman Haller<br>3920 Zermatt<br>Switzerland<br><a href=\"mailto:rh@arm.swiss\">rh@arm.swiss</a>"),
     ("Privacy", "This website sets no cookies, uses no analytics and loads no fonts or content from third parties. It is hosted on GitHub Pages (GitHub Inc., USA). When the site is accessed, GitHub processes technically necessary data such as the IP address in order to deliver it. If you write to me by e-mail, I use your details only to reply."),
-    ("Images", "Photos of the Biglen factory 2014, the Hörnli hut, 3100 Kulmhotel Gornergrat, the Grand Hotel Zermatterhof and the Riffelberg: Gaudenz Danuser. Studio flat Biglen 2015: Marcel Rickli. Zermatt c. 1856: Johann Rudolf Dill, Swiss National Library, public domain. Other photos: Roman Haller, Matterhorn Group and the organisers of the events mentioned."),
+    ("Images", "Photos of the Biglen factory 2014, the Hörnli hut, 3100 Kulmhotel Gornergrat, the Grand Hotel Zermatterhof and the Riffelberg: Gaudenz Danuser. Studio flat Biglen 2015: Marcel Rickli. Silo Biglen 2020: Martin Zettel. Zermatt c. 1856: Johann Rudolf Dill, Swiss National Library, public domain. Other photos: Roman Haller, Matterhorn Group and the organisers of the events mentioned."),
   ],
   "back": "Back to the homepage",
   "notfound": "This page no longer exists.",
@@ -333,7 +337,7 @@ def page(t):
         elif w["layout"] == "trio":
             a = w["imgs"]
             pics = ('<div class="work-pics trio">' + fig(a[0][0], a[0][1], "(min-width: 900px) 40vw, 100vw", "t-a")
-                    + fig(a[1][0], a[1][1], "(min-width: 900px) 28vw, 50vw", "t-b") + fig(a[2][0], a[2][1], "(min-width: 900px) 28vw, 50vw", "t-c") + "</div>")
+                    + fig(a[1][0], a[1][1], "(min-width: 900px) 28vw, 50vw", "t-b", pos=w.get("pos")) + fig(a[2][0], a[2][1], "(min-width: 900px) 28vw, 50vw", "t-c") + "</div>")
         else:
             pics = '<div class="work-pics single">' + fig(w["imgs"][0][0], w["imgs"][0][1], "(min-width: 900px) 62vw, 100vw") + "</div>"
         items += f'<article class="work work-{w["layout"]}">{pics}{text}</article>\n'

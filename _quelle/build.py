@@ -275,7 +275,7 @@ def header(t, home=True):
 def footer(t):
     imp = "/impressum/" if t["lang"] != "en" else "/en/legal/"
     return f"""<footer class="foot">
-  <span>© 2026 Roman Haller, Zermatt</span>
+  <span>© 2027 Roman Haller, Zermatt</span>
   <span class="foot-links"><a href="https://www.linkedin.com/in/romanhaller/" rel="noopener">LinkedIn</a><a href="https://www.strava.com/athletes/22958186" rel="noopener">Strava</a><a href="https://www.arm.swiss" rel="noopener">arm.swiss</a><a href="{imp}">{t['imprint']}</a></span>
 </footer>
 <script>document.querySelectorAll('.menu-panel a').forEach(function(a){{a.addEventListener('click',function(){{var d=a.closest('details');if(d)d.removeAttribute('open')}})}})</script>

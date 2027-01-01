@@ -81,7 +81,6 @@ T = {
   "h_today": "ARM – Private Office",
   "today": [
     "Mit ARM (Arm AG, Zermatt) verbinde ich Investoren, Entwickler, Betreiber und öffentliche Institutionen, in der Schweiz und international. Im Zentrum stehen bewirtschaftete Immobilien: Hotels und Resorts, Serviced Apartments und bewirtschaftete Wohnungen, Branded Residences, Workation und gemischt genutzte Areale. Dazu kommen Standort- und Destinationsentwicklung.",
-    "Die Arbeit beginnt mit Recherche. Wem gehört ein Haus, wer entscheidet, wo bewegt sich etwas? Danach spreche ich die Leute direkt an.",
   ],
   "today_cta": "arm.swiss besuchen",
   "h_velo": "Velo und Berg",
@@ -174,7 +173,6 @@ T = {
   "h_today": "ARM – Private Office",
   "today": [
     "With ARM (Arm AG, Zermatt) I bring together investors, developers, operators and public institutions, in Switzerland and internationally. The focus is on managed real estate: hotels and resorts, serviced apartments and managed residences, branded residences, workation and mixed-use sites, as well as location and destination development.",
-    "The work starts with research. Who owns a property, who decides, where is something moving? Then I approach the people directly.",
   ],
   "today_cta": "Visit arm.swiss",
   "h_velo": "Cycling and mountains",

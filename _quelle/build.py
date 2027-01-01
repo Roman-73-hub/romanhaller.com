@@ -9,7 +9,7 @@ BASE = "https://www.romanhaller.com"
 DIARY = os.environ.get("DIARY", os.path.join(HERE, "tagebuch.json"))
 if not os.path.exists(DIARY):
     DIARY = "/home/claude/diary/tagebuch.json"
-CSS_V = "41"
+CSS_V = "42"
 
 def size(name, w):
     return Image.open(f"{OUT}/img/{name}-{w}.jpg").size
@@ -31,7 +31,7 @@ T = {
   "lang": "de-CH", "path": "/", "other": "/en/", "other_label": "EN", "other_name": "English", "navlabel": "Hauptnavigation",
   "title": "Roman Haller · Zermatt",
   "desc": "Roman Haller, Unternehmer in Zermatt. Seit über 25 Jahren in Hotellerie, Tourismus und Immobilien, heute mit ARM – Private Office.",
-  "nav": [("#zermatt", "Zermatt"), ("#herkunft", "Herkunft"), ("#arbeiten", "Arbeiten"), ("#werdegang", "Werdegang"), ("#velo", "Velo"), ("#kontakt", "Kontakt")],
+  "nav": [("#heute", "ARM"), ("#zermatt", "Zermatt"), ("#herkunft", "Herkunft"), ("#arbeiten", "Arbeiten"), ("#werdegang", "Werdegang"), ("#velo", "Velo"), ("#kontakt", "Kontakt")],
   "ids": ["herkunft", "arbeiten", "werdegang", "heute", "velo", "kontakt"],
   "hero_l": "Biglen", "hero_r": "Zermatt",
   "hero_alt_l": "Webstuhl in der Fabrik der Arm AG in Biglen, 2014",
@@ -40,8 +40,8 @@ T = {
   "statement2": "Heute bringe ich mit meinem Private Office ARM Investoren, Entwickler, Betreiber und Gemeinden zusammen.",
   "portrait_alt": "Porträt Roman Haller",
   "z_h": "Zermatt", "z_sub": "Vom Bauerndorf zur Weltmarke",
-  "z_lead": "Über die Festtage erzähle ich in neun Folgen, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. Vom Loskauf der Bauern 1538 bis zum Nein zur Strasse 1972.",
-  "z_text": "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. Erfunden ist nichts. Die erste Folge erscheint am 24. Dezember, die letzte am 5. Januar.",
+  "z_lead": "In neun Folgen erzähle ich, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. Vom Loskauf der Bauern 1538 bis zum Nein zur Strasse 1972.",
+  "z_text": "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. Erfunden ist nichts. Die Serie läuft vom 24. Dezember 2026 bis zum 5. Januar 2027.",
   "z_cta": "Zur Serie", "z_href": "/zermatt/",
   "z_alt": "Anton Reckziegel, Plakat für die Bahnen Visp–Zermatt und Zermatt–Gornergrat und die Hotels Seiler, 1898 (Ausschnitt)",
   "h_origin": "Zwei Orte",
@@ -53,25 +53,16 @@ T = {
   "cap_hobel": "Hobelbank in der Fabrik der Arm AG, 2014. Foto: Gaudenz Danuser",
   "h_work": "Arbeiten",
   "work": [
-    {"y": "2015–2020", "t": "Fabrikareal Biglen",
-     "d": "Umnutzung der früheren Webstuhlfabrik: 3’000 m³ zu Atelierwohnungen, Volumen CHF 8 Mio. Als Eigentümer war ich verantwortlich für Business- und Finanzplan, Architekturkonzept, Kosten, Termine und Qualität. Die Liegenschaft ist verkauft.",
-     "imgs": [("fabrikhalle", "Fabrikhalle vor dem Umbau, 2014. Foto: Gaudenz Danuser"), ("biglen-kueche", "Atelierwohnung mit Küche nach dem Umbau, 2015. Foto: Marcel Rickli")], "layout": "pair"},
-    {'y': '2015', 't': 'Zuhause bei Atelier Arm', 'd': 'Drei Gesprächsabende über Textil, Design und Innenarchitektur in der alten Fabrikhalle, zusammen mit der Zeitschrift Hochparterre. Gastgeber waren Lilia Glanzmann von Hochparterre und ich. Zu Gast: Jörg Boner, Eliane Ernst, Iria Degen, Martin Leuthold, Annette Douglas und Rolf Nöthiger.</p><p><a class="btn" href="https://www.atelierarm.ch/zuhause-bei-atelier-arm" rel="noopener">Die drei Abende im Film</a>', 'imgs': [('atelier-talk', 'Bühne in der Fabrikhalle vor dem dritten Abend, 11. Februar 2015. Foto: Blitz & Donner, Bern')], 'layout': 'wide'},
-    {'y': '2019–2020', 't': 'Das Silo', 'd': 'Umbau des alten Holzspänesilos hinter der Fabrik zu einer Turmwohnung. Grundfläche rund fünf mal sechs Meter, drei Geschosse, Dachterrasse auf über elf Metern Höhe. Beton, zugemauerte Öffnungen und Leitungen sind sichtbar geblieben. Ich war Bauherr, Architekten waren ANS Architekten.', 'imgs': [('silo', 'Das Silo nach dem Umbau, Juni 2020, rechts die frühere Fabrik. Foto: Martin Zettel'), ('silo-vorher', 'Das Silo vor dem Umbau, 2015. Foto: Gaudenz Danuser'), ('silo-innen', 'Küche und Wohnraum im Erdgeschoss des Silos, 2020. Foto: Martin Zettel')], 'layout': 'trio', 'pos': '40% 15%'},
+    {'y': '2015–2020', 't': 'Fabrikareal und Silo, Biglen', 'd': 'Umnutzung der früheren Webstuhlfabrik: 3’000 m³ zu Atelierwohnungen, Volumen CHF 8 Mio. Als Eigentümer war ich verantwortlich für Business- und Finanzplan, Architekturkonzept, Kosten, Termine und Qualität. Die Liegenschaft ist verkauft.</p><p>2019/2020 wurde aus dem alten Holzspänesilo eine Turmwohnung: Grundfläche rund fünf mal sechs Meter, drei Geschosse, Dachterrasse auf über elf Metern Höhe. Architekten waren ANS Architekten.</p><p>Begonnen hat es im Winter 2015: Mit der Zeitschrift Hochparterre luden wir zu drei Gesprächsabenden über Textil, Design und Innenarchitektur in die Fabrikhalle.</p><p><a class="btn" href="https://www.atelierarm.ch/zuhause-bei-atelier-arm" rel="noopener">«Zuhause bei Atelier Arm» im Film</a>', 'imgs': [('silo', 'Das Silo nach dem Umbau, Juni 2020, rechts die frühere Fabrik. Foto: Martin Zettel'), ('silo-vorher', 'Das Silo vor dem Umbau, 2015. Foto: Gaudenz Danuser'), ('silo-innen', 'Küche und Wohnraum im Erdgeschoss des Silos, 2020. Foto: Martin Zettel'), ('fabrikhalle', 'Fabrikhalle vor dem Umbau, 2014. Foto: Gaudenz Danuser'), ('atelier-talk', 'Bühne in der Fabrikhalle, 11. Februar 2015. Foto: Blitz & Donner, Bern'), ('biglen-kueche', 'Atelierwohnung nach dem Umbau, 2015. Foto: Marcel Rickli')], 'layout': 'trio', 'pos': '40% 15%'},
     {"y": "2008–2021", "t": "3100 Kulmhotel Gornergrat",
      "d": "Relaunch und Neupositionierung des höchstgelegenen Hotels der Schweizer Alpen: Marketing- und Verkaufsstrategie, Online-Vertrieb und Verkaufsreisen nach Europa, Nordamerika und Asien. Von 2014 bis 2020 sass ich zudem im Verwaltungsrat der Gornergrat Experience AG, dem Joint Venture von BVZ Gruppe und Matterhorn Group.",
      "imgs": [("kulm-abend", "3100 Kulmhotel Gornergrat in der Abenddämmerung. Foto: Gaudenz Danuser")], "layout": "wide"},
     {"y": "2008–2021", "t": "Grand Hotel Zermatterhof und Riffelhaus 1853",
      "d": "Repositionierung des Grand Hotel Zermatterhof und seiner Restaurants, Rebranding des Riffelhaus 1853. Für die Hotels der Matterhorn Group dazu ein zentrales Reservierungssystem und ein Reporting für die ganze Gruppe, mit 21 % mehr Umsatz in 18 Monaten.",
-     "imgs": [("zermatterhof", "Grand Hotel Zermatterhof am Abend. Foto: Gaudenz Danuser"), ("zermatterhof-lounge", "Lounge im Grand Hotel Zermatterhof. Foto: Gaudenz Danuser"), ("riffelberg-winter", "Hotel am Riffelberg im Winter, im Hintergrund das Matterhorn. Foto: Gaudenz Danuser")], "layout": "trio"},
+     "imgs": [("riffelberg-winter", "Hotel am Riffelberg im Winter, im Hintergrund das Matterhorn. Foto: Gaudenz Danuser"), ("zermatterhof", "Grand Hotel Zermatterhof am Abend. Foto: Gaudenz Danuser"), ("zermatterhof-lounge", "Lounge im Grand Hotel Zermatterhof. Foto: Gaudenz Danuser")], "layout": "trio", "pos": "42% 50%"},
     {"y": "2014–2015", "t": "150 Jahre Erstbesteigung des Matterhorns",
      "d": "Roadmap und Partnerschaftskonzept zum Jubiläum 2015. Für die Hörnlihütte, die in dieser Zeit erneuert wurde, die Kommunikation, die Partnerschaften und die Website. Während des Umbaus stand auf 2’880 m ein Basislager.",
      "imgs": [("hoernli-basislager", "Basislager beim Umbau der Hörnlihütte, 2014. Foto: Gaudenz Danuser")], "layout": "wide-r"},
-  ],
-  "more_h": "Weitere Arbeiten",
-  "more": [
-    ("2024–2026", "Gemeinden und Bauherren im Oberwallis", "Mit der Quant AG: Business- und Betriebsplanung für den Camping Täsch, Nutzungsevaluation für das Turbina-Areal in Zermatt, Roadmap mit Raumprogramm für das Rifugio by CERVO in Täsch."),
-    ("2001–2002", "Expo.02", "Stellvertreter des Projektleiters Swisscom an der Landesausstellung, Mitarbeit im Projektcontrolling eines Engagements von CHF 74 Mio."),
   ],
   "h_cv": "Werdegang",
   "cv": [
@@ -133,7 +124,7 @@ T = {
   "lang": "en", "path": "/en/", "other": "/", "other_label": "DE", "other_name": "Deutsch", "navlabel": "Main navigation",
   "title": "Roman Haller · Zermatt",
   "desc": "Roman Haller, entrepreneur in Zermatt. More than 25 years in hospitality, tourism and real estate, today with ARM – Private Office.",
-  "nav": [("#zermatt", "Zermatt"), ("#origins", "Origins"), ("#work", "Work"), ("#career", "Career"), ("#cycling", "Cycling"), ("#contact", "Contact")],
+  "nav": [("#today", "ARM"), ("#zermatt", "Zermatt"), ("#origins", "Origins"), ("#work", "Work"), ("#career", "Career"), ("#cycling", "Cycling"), ("#contact", "Contact")],
   "ids": ["origins", "work", "career", "today", "cycling", "contact"],
   "hero_l": "Biglen", "hero_r": "Zermatt",
   "hero_alt_l": "Loom in the Arm AG factory in Biglen, 2014",
@@ -142,8 +133,8 @@ T = {
   "statement2": "Today, through my private office ARM, I bring together investors, developers, operators and communes.",
   "portrait_alt": "Portrait of Roman Haller",
   "z_h": "Zermatt", "z_sub": "From farming village to world brand",
-  "z_lead": "Over the holidays I am telling, in nine parts, how a poor mountain village in the Valais became a world brand. From the farmers buying their freedom in 1538 to the vote against the road in 1972.",
-  "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The first part appears on 24 December, the last on 5 January.",
+  "z_lead": "In nine parts I tell how a poor mountain village in the Valais became a world brand. From the farmers buying their freedom in 1538 to the vote against the road in 1972.",
+  "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The series runs from 24 December 2026 to 5 January 2027.",
   "z_cta": "Read the series", "z_href": "/en/zermatt/",
   "z_alt": "Anton Reckziegel, poster for the Visp–Zermatt and Zermatt–Gornergrat railways and the Seiler hotels, 1898 (detail)",
   "h_origin": "Two places",
@@ -155,25 +146,16 @@ T = {
   "cap_hobel": "Workbench in the Arm AG factory, 2014. Photo: Gaudenz Danuser",
   "h_work": "Work",
   "work": [
-    {"y": "2015–2020", "t": "Biglen factory site",
-     "d": "Conversion of the former loom factory: 3,000 m³ into studio apartments, volume CHF 8m. As owner I was responsible for the business and financial plan, the architectural concept, cost, schedule and quality. The property has been sold.",
-     "imgs": [("fabrikhalle", "Factory hall before the conversion, 2014. Photo: Gaudenz Danuser"), ("biglen-kueche", "Studio flat with kitchen after the conversion, 2015. Photo: Marcel Rickli")], "layout": "pair"},
-    {'y': '2015', 't': 'Zuhause bei Atelier Arm', 'd': 'Three evenings of talks on textiles, design and interiors in the old factory hall, together with the architecture magazine Hochparterre. The hosts were Lilia Glanzmann of Hochparterre and myself. Our guests: Jörg Boner, Eliane Ernst, Iria Degen, Martin Leuthold, Annette Douglas and Rolf Nöthiger.</p><p><a class="btn" href="https://www.atelierarm.ch/zuhause-bei-atelier-arm" rel="noopener">The three evenings on film (in German)</a>', 'imgs': [('atelier-talk', 'The stage in the factory hall before the third evening, 11 February 2015. Photo: Blitz & Donner, Bern')], 'layout': 'wide'},
-    {'y': '2019–2020', 't': 'The Silo', 'd': 'Conversion of the old wood-chip silo behind the factory into a tower home. A footprint of about five by six metres, three floors and a roof terrace more than eleven metres up. Concrete, walled-up openings and pipework were left visible. I was the client, the architects were ANS Architekten.', 'imgs': [('silo', 'The Silo after the conversion, June 2020, with the former factory on the right. Photo: Martin Zettel'), ('silo-vorher', 'The Silo before the conversion, 2015. Photo: Gaudenz Danuser'), ('silo-innen', 'Kitchen and living space on the ground floor of the Silo, 2020. Photo: Martin Zettel')], 'layout': 'trio', 'pos': '40% 15%'},
+    {'y': '2015–2020', 't': 'Factory site and Silo, Biglen', 'd': 'Conversion of the former loom factory: 3,000 m³ into studio apartments, volume CHF 8m. As owner I was responsible for the business and financial plan, the architectural concept, cost, schedule and quality. The property has been sold.</p><p>In 2019/2020 the old wood-chip silo became a tower home: a footprint of about five by six metres, three floors and a roof terrace more than eleven metres up. The architects were ANS Architekten.</p><p>It all began in the winter of 2015, when we and the architecture magazine Hochparterre hosted three evenings of talks on textiles, design and interiors in the factory hall.</p><p><a class="btn" href="https://www.atelierarm.ch/zuhause-bei-atelier-arm" rel="noopener">“Zuhause bei Atelier Arm” on film (in German)</a>', 'imgs': [('silo', 'The Silo after the conversion, June 2020, with the former factory on the right. Photo: Martin Zettel'), ('silo-vorher', 'The Silo before the conversion, 2015. Photo: Gaudenz Danuser'), ('silo-innen', 'Kitchen and living space on the ground floor of the Silo, 2020. Photo: Martin Zettel'), ('fabrikhalle', 'Factory hall before the conversion, 2014. Photo: Gaudenz Danuser'), ('atelier-talk', 'The stage in the factory hall, 11 February 2015. Photo: Blitz & Donner, Bern'), ('biglen-kueche', 'Studio flat after the conversion, 2015. Photo: Marcel Rickli')], 'layout': 'trio', 'pos': '40% 15%'},
     {"y": "2008–2021", "t": "3100 Kulmhotel Gornergrat",
      "d": "Relaunch and repositioning of the highest hotel in the Swiss Alps: marketing and sales strategy, online distribution and sales trips to Europe, North America and Asia. From 2014 to 2020 I also sat on the board of Gornergrat Experience AG, the joint venture of BVZ Group and Matterhorn Group.",
      "imgs": [("kulm-abend", "3100 Kulmhotel Gornergrat at dusk. Photo: Gaudenz Danuser")], "layout": "wide"},
     {"y": "2008–2021", "t": "Grand Hotel Zermatterhof and Riffelhaus 1853",
      "d": "Repositioning of the Grand Hotel Zermatterhof and its restaurants, rebranding of the Riffelhaus 1853. For the Matterhorn Group hotels also a central reservation system and group-wide reporting, with 21% more revenue in 18 months.",
-     "imgs": [("zermatterhof", "Grand Hotel Zermatterhof in the evening. Photo: Gaudenz Danuser"), ("zermatterhof-lounge", "Lounge at the Grand Hotel Zermatterhof. Photo: Gaudenz Danuser"), ("riffelberg-winter", "Hotel on the Riffelberg in winter, with the Matterhorn. Photo: Gaudenz Danuser")], "layout": "trio"},
+     "imgs": [("riffelberg-winter", "Hotel on the Riffelberg in winter, with the Matterhorn. Photo: Gaudenz Danuser"), ("zermatterhof", "Grand Hotel Zermatterhof in the evening. Photo: Gaudenz Danuser"), ("zermatterhof-lounge", "Lounge at the Grand Hotel Zermatterhof. Photo: Gaudenz Danuser")], "layout": "trio", "pos": "42% 50%"},
     {"y": "2014–2015", "t": "150 years since the first ascent of the Matterhorn",
      "d": "Roadmap and partnership concept for the 2015 anniversary. For the Hörnli hut, rebuilt at the time, the communication, the partnerships and the website. During the rebuild a base camp stood at 2,880 m.",
      "imgs": [("hoernli-basislager", "Base camp during the rebuild of the Hörnli hut, 2014. Photo: Gaudenz Danuser")], "layout": "wide-r"},
-  ],
-  "more_h": "More work",
-  "more": [
-    ("2024–2026", "Communes and developers in the Upper Valais", "With Quant AG: business and operating plan for Camping Täsch, use evaluation for the Turbina site in Zermatt, roadmap and space programme for Rifugio by CERVO in Täsch."),
-    ("2001–2002", "Expo.02", "Deputy project manager for Swisscom at the Swiss national exhibition, project controlling of a CHF 74m engagement."),
   ],
   "h_cv": "Career",
   "cv": [
@@ -317,6 +299,13 @@ def page(t):
   <figure class="intro-portrait">{img('portrait', t['portrait_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
 </section>
 """
+    # ARM
+    tp = "".join(f"<p>{p}</p>" for p in t["today"])
+    s += f"""<section id="{i[3]}" class="arm">
+  <h2>{t['h_today']}</h2>
+  <div class="arm-text">{tp}<p><a class="btn" href="https://www.arm.swiss" rel="noopener">{t['today_cta']}</a></p></div>
+</section>
+"""
     # Zermatt-Serie
     s += f"""<section id="zermatt" class="origin z-origin">
   <figure class="origin-img">{img('zermatt-reckziegel', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}<figcaption>{t['z_alt']}</figcaption></figure>
@@ -338,16 +327,15 @@ def page(t):
             pics = '<div class="work-pics pair">' + "".join(fig(a, b, "(min-width: 900px) 34vw, 100vw") for a, b in w["imgs"]) + "</div>"
         elif w["layout"] == "trio":
             a = w["imgs"]
-            pics = ('<div class="work-pics trio">' + fig(a[0][0], a[0][1], "(min-width: 900px) 40vw, 100vw", "t-a")
-                    + fig(a[1][0], a[1][1], "(min-width: 900px) 28vw, 50vw", "t-b", pos=w.get("pos")) + fig(a[2][0], a[2][1], "(min-width: 900px) 28vw, 50vw", "t-c") + "</div>")
+            pics = ('<div class="work-pics trio">' + fig(a[0][0], a[0][1], "(min-width: 900px) 72vw, 100vw", "t-a")
+                    + fig(a[1][0], a[1][1], "(min-width: 900px) 28vw, 50vw", "t-b", pos=w.get("pos")) + fig(a[2][0], a[2][1], "(min-width: 900px) 46vw, 50vw", "t-c")
+                    + "".join(fig(x, y, "(min-width: 900px) 24vw, 50vw", "t-d") for x, y in a[3:]) + "</div>")
         else:
-            pics = '<div class="work-pics single">' + fig(w["imgs"][0][0], w["imgs"][0][1], "(min-width: 900px) 62vw, 100vw") + "</div>"
+            pics = '<div class="work-pics single">' + fig(w["imgs"][0][0], w["imgs"][0][1], "(min-width: 900px) 72vw, 100vw") + "</div>"
         items += f'<article class="work work-{w["layout"]}">{pics}{text}</article>\n'
-    more = "".join(f'<div class="more-item"><p class="year">{y}</p><h3>{n}</h3><p>{d}</p></div>' for y, n, d in t["more"])
     s += f"""<section id="{i[1]}" class="works">
   <h2 class="sec-h">{t['h_work']}</h2>
   {items}
-  <div class="more"><h3 class="more-h">{t['more_h']}</h3><div class="more-grid">{more}</div></div>
 </section>
 """
     # Werdegang
@@ -355,13 +343,6 @@ def page(t):
     s += f"""<section id="{i[2]}" class="cv-sec">
   <h2 class="sec-h">{t['h_cv']}</h2>
   <ol class="cv">{rows}</ol>
-</section>
-"""
-    # ARM
-    tp = "".join(f"<p>{p}</p>" for p in t["today"])
-    s += f"""<section id="{i[3]}" class="arm">
-  <h2>{t['h_today']}</h2>
-  <div class="arm-text">{tp}<p><a class="btn" href="https://www.arm.swiss" rel="noopener">{t['today_cta']}</a></p></div>
 </section>
 """
     # Velo

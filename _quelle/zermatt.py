@@ -43,7 +43,7 @@ SPRACHEN = {
     "de": {"pfad": "/zermatt/", "serie": "Zermatt. Vom Bauerndorf zur Weltmarke", "folge": "Folge", "von": "von 9",
            "uebersicht": "Übersicht", "folgt": "erscheint am", "quellen": "Quellen:", "anderes": "English", "andere": "en",
            "liste": "Die Folgen",
-           "intro": ("Über die Festtage erzähle ich in neun Folgen, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. "
+           "intro": ("In neun Folgen erzähle ich, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. "
                      "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. "
                      "Erfunden ist nichts. Wo die Quellen schweigen oder sich widersprechen, steht das im Text."),
            "hinweis": 'Die deutsche Fassung ist das Original. Auf <a href="https://www.linkedin.com/in/romanhaller/" rel="noopener">LinkedIn</a> erscheinen die Folgen auf Englisch, die englische Fassung steht auch <a href="{andere}">hier</a>.',
@@ -51,7 +51,7 @@ SPRACHEN = {
     "en": {"pfad": "/en/zermatt/", "serie": "Zermatt. From farming village to world brand", "folge": "Part", "von": "of 9",
            "uebersicht": "Overview", "folgt": "appears on", "quellen": "Sources:", "anderes": "Deutsch", "andere": "de-CH",
            "liste": "The parts",
-           "intro": ("Over the holidays I am telling, in nine parts, how a poor mountain village in the Valais became a world brand. "
+           "intro": ("In nine parts I tell how a poor mountain village in the Valais became a world brand. "
                      "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. "
                      "Nothing is invented. Where the sources are silent or contradict each other, the text says so."),
            "hinweis": 'The German version is the original, <a href="{andere}">here on this site</a>. The English version also appears as articles on <a href="https://www.linkedin.com/in/romanhaller/" rel="noopener">LinkedIn</a>.',

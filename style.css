@@ -381,3 +381,9 @@ p{text-wrap:pretty}
   .work-pair .work-text h3,.work-pair .work-text .year{margin:0}
 }
 @media (max-width:600px){:root{--t-body:17px;--t-small:17px;--t-h3:17px;--t-lead:25px;--t-h2:25px}}
+
+/* Bildblock Biglen */
+.work-trio .t-d{order:3}
+.work-trio .t-d img{aspect-ratio:3/2;object-fit:cover}
+@media (max-width:600px){.work-trio .t-d:last-child{grid-column:1/3}}
+.arm+.z-origin{padding-top:var(--space)}

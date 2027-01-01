@@ -9,7 +9,7 @@ BASE = "https://www.romanhaller.com"
 DIARY = os.environ.get("DIARY", os.path.join(HERE, "tagebuch.json"))
 if not os.path.exists(DIARY):
     DIARY = "/home/claude/diary/tagebuch.json"
-CSS_V = "37"
+CSS_V = "40"
 
 def size(name, w):
     return Image.open(f"{OUT}/img/{name}-{w}.jpg").size
@@ -30,18 +30,18 @@ T = {
 "de": {
   "lang": "de-CH", "path": "/", "other": "/en/", "other_label": "EN", "other_name": "English", "navlabel": "Hauptnavigation",
   "title": "Roman Haller · Zermatt",
-  "desc": "Roman Haller, Unternehmer in Zermatt. Seit über 25 Jahren in Hotellerie, Tourismus und Immobilien, heute mit ARM – Private Office.",
+  "desc": "Roman Haller, Unternehmer in Zermatt. Seit über 25 Jahren in Hotellerie, Tourismus und Immobilien, heute mit ARM – Private Office.",
   "nav": [("#zermatt", "Zermatt"), ("#herkunft", "Herkunft"), ("#arbeiten", "Arbeiten"), ("#werdegang", "Werdegang"), ("#velo", "Velo"), ("#kontakt", "Kontakt")],
   "ids": ["herkunft", "arbeiten", "werdegang", "heute", "velo", "kontakt"],
   "hero_l": "Biglen", "hero_r": "Zermatt",
   "hero_alt_l": "Webstuhl in der Fabrik der Arm AG in Biglen, 2014",
   "hero_alt_r": "Matterhorn mit dem 3100 Kulmhotel Gornergrat",
-  "statement": "Ich komme aus Biglen bei Bern, habe Schreiner gelernt und später am IMD in Lausanne den Executive MBA abgeschlossen. Seit Anfang der 1990er Jahre lebe ich in Zermatt und arbeite seit über 25 Jahren in Hotellerie, Tourismus und Immobilien.",
+  "statement": "Ich komme aus Biglen bei Bern, habe Schreiner gelernt und später am IMD in Lausanne den Executive MBA abgeschlossen. Seit Anfang der 1990er Jahre lebe ich in Zermatt und arbeite seit über 25 Jahren in Hotellerie, Tourismus und Immobilien.",
   "statement2": "Heute bringe ich mit meinem Private Office ARM Investoren, Entwickler, Betreiber und Gemeinden zusammen.",
   "portrait_alt": "Porträt Roman Haller",
   "z_h": "Zermatt", "z_sub": "Vom Bauerndorf zur Weltmarke",
   "z_lead": "Über die Festtage erzähle ich in neun Folgen, wie aus einem armen Bergdorf im Wallis eine Weltmarke wurde. Vom Loskauf der Bauern 1538 bis zum Nein zur Strasse 1972.",
-  "z_text": "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. Erfunden ist nichts. Die erste Folge erscheint am 24. Dezember, die letzte am 5. Januar.",
+  "z_text": "Jede Folge stützt sich auf Bücher von Menschen aus dem Tal, die meisten in kleinen Auflagen gedruckt und ausserhalb kaum zu finden. Erfunden ist nichts. Die erste Folge erscheint am 24. Dezember, die letzte am 5. Januar.",
   "z_cta": "Zur Serie", "z_href": "/zermatt/",
   "z_alt": "Anton Reckziegel, Plakat für die Bahnen Visp–Zermatt und Zermatt–Gornergrat und die Hotels Seiler, 1898 (Ausschnitt)",
   "h_origin": "Zwei Orte",
@@ -54,16 +54,16 @@ T = {
   "h_work": "Arbeiten",
   "work": [
     {"y": "2015–2020", "t": "Fabrikareal Biglen",
-     "d": "Umnutzung der früheren Webstuhlfabrik: 3'000 m³ zu Atelierwohnungen, Volumen CHF 8 Mio. Als Eigentümer war ich verantwortlich für Business- und Finanzplan, Architekturkonzept, Kosten, Termine und Qualität. Mit der Zeitschrift Hochparterre haben wir den Umbau mit Anlässen vor Ort begleitet. Die Liegenschaft ist verkauft.",
+     "d": "Umnutzung der früheren Webstuhlfabrik: 3’000 m³ zu Atelierwohnungen, Volumen CHF 8 Mio. Als Eigentümer war ich verantwortlich für Business- und Finanzplan, Architekturkonzept, Kosten, Termine und Qualität. Mit der Zeitschrift Hochparterre haben wir den Umbau mit Anlässen vor Ort begleitet. Die Liegenschaft ist verkauft.",
      "imgs": [("fabrikhalle", "Fabrikhalle vor dem Umbau, 2014"), ("biglen-kueche", "Atelierwohnung mit Küche nach dem Umbau, 2015. Foto: Marcel Rickli")], "layout": "pair"},
     {"y": "2008–2021", "t": "3100 Kulmhotel Gornergrat",
      "d": "Relaunch und Neupositionierung des höchstgelegenen Hotels der Schweizer Alpen: Marketing- und Verkaufsstrategie, Online-Vertrieb und Verkaufsreisen nach Europa, Nordamerika und Asien. Von 2014 bis 2020 sass ich zudem im Verwaltungsrat der Gornergrat Experience AG, dem Joint Venture von BVZ Gruppe und Matterhorn Group.",
      "imgs": [("kulm-abend", "3100 Kulmhotel Gornergrat in der Abenddämmerung")], "layout": "wide"},
     {"y": "2008–2021", "t": "Grand Hotel Zermatterhof und Riffelhaus 1853",
-     "d": "Repositionierung des Grand Hotel Zermatterhof und seiner Restaurants, Rebranding des Riffelhaus 1853. Für die Hotels der Matterhorn Group dazu ein zentrales Reservierungssystem und ein Reporting für die ganze Gruppe, mit 21 % mehr Umsatz in 18 Monaten.",
+     "d": "Repositionierung des Grand Hotel Zermatterhof und seiner Restaurants, Rebranding des Riffelhaus 1853. Für die Hotels der Matterhorn Group dazu ein zentrales Reservierungssystem und ein Reporting für die ganze Gruppe, mit 21 % mehr Umsatz in 18 Monaten.",
      "imgs": [("zermatterhof", "Grand Hotel Zermatterhof am Abend"), ("zermatterhof-lounge", "Lounge im Grand Hotel Zermatterhof"), ("riffelberg-winter", "Hotel am Riffelberg im Winter, im Hintergrund das Matterhorn")], "layout": "trio"},
     {"y": "2014–2015", "t": "150 Jahre Erstbesteigung des Matterhorns",
-     "d": "Roadmap und Partnerschaftskonzept zum Jubiläum 2015. Für die Hörnlihütte, die in dieser Zeit erneuert wurde, die Kommunikation, die Partnerschaften und die Website. Während des Umbaus stand auf 2'880 m ein Basislager.",
+     "d": "Roadmap und Partnerschaftskonzept zum Jubiläum 2015. Für die Hörnlihütte, die in dieser Zeit erneuert wurde, die Kommunikation, die Partnerschaften und die Website. Während des Umbaus stand auf 2’880 m ein Basislager.",
      "imgs": [("hoernli-basislager", "Basislager beim Umbau der Hörnlihütte, 2014. Foto: Gaudenz Danuser")], "layout": "wide-r"},
   ],
   "more_h": "Weitere Arbeiten",
@@ -92,11 +92,11 @@ T = {
   "today_cta": "arm.swiss besuchen",
   "h_velo": "Velo und Berg",
   "velo_lead": "Im August 2023 bin ich von Zermatt nach Bern gefahren, über alle damals 124 offiziellen Schweizer Strassenpässe.",
-  "stats": [("124", "Pässe"), ("21", "Tage"), ("1'916", "Kilometer"), ("54'310", "Höhenmeter")],
+  "stats": [("124", "Pässe"), ("21", "Tage"), ("1’916", "Kilometer"), ("54’310", "Höhenmeter")],
   "diary": "Das Tagebuch der 21 Tage lesen",
   "rides_h": "Klassiker",
   "rides": [
-    ("2023", "Tour de Suisse Challenge", "1'131 km, 18'790 Höhenmeter"),
+    ("2023", "Tour de Suisse Challenge", "1’131 km, 18’790 Höhenmeter"),
     ("2023", "Paris-Roubaix Challenge", "170 km über die Pavés"),
     ("2024", "Strade Bianche Gran Fondo", "144 km auf Schotter, Ziel in Siena"),
     ("2025", "Ronde van Vlaanderen", "229 km"),
@@ -140,7 +140,7 @@ T = {
   "portrait_alt": "Portrait of Roman Haller",
   "z_h": "Zermatt", "z_sub": "From farming village to world brand",
   "z_lead": "Over the holidays I am telling, in nine parts, how a poor mountain village in the Valais became a world brand. From the farmers buying their freedom in 1538 to the vote against the road in 1972.",
-  "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The first part appears on 24 December, the last on 5 January.",
+  "z_text": "Each part rests on books written by people from the valley, most of them printed in small runs and hard to find outside it. Nothing is invented. The first part appears on 24 December, the last on 5 January.",
   "z_cta": "Read the series", "z_href": "/en/zermatt/",
   "z_alt": "Anton Reckziegel, poster for the Visp–Zermatt and Zermatt–Gornergrat railways and the Seiler hotels, 1898 (detail)",
   "h_origin": "Two places",
@@ -159,7 +159,7 @@ T = {
      "d": "Relaunch and repositioning of the highest hotel in the Swiss Alps: marketing and sales strategy, online distribution and sales trips to Europe, North America and Asia. From 2014 to 2020 I also sat on the board of Gornergrat Experience AG, the joint venture of BVZ Group and Matterhorn Group.",
      "imgs": [("kulm-abend", "3100 Kulmhotel Gornergrat at dusk")], "layout": "wide"},
     {"y": "2008–2021", "t": "Grand Hotel Zermatterhof and Riffelhaus 1853",
-     "d": "Repositioning of the Grand Hotel Zermatterhof and its restaurants, rebranding of the Riffelhaus 1853. For the Matterhorn Group hotels also a central reservation system and group-wide reporting, with 21% more revenue in 18 months.",
+     "d": "Repositioning of the Grand Hotel Zermatterhof and its restaurants, rebranding of the Riffelhaus 1853. For the Matterhorn Group hotels also a central reservation system and group-wide reporting, with 21% more revenue in 18 months.",
      "imgs": [("zermatterhof", "Grand Hotel Zermatterhof in the evening"), ("zermatterhof-lounge", "Lounge at the Grand Hotel Zermatterhof"), ("riffelberg-winter", "Hotel on the Riffelberg in winter, with the Matterhorn")], "layout": "trio"},
     {"y": "2014–2015", "t": "150 years since the first ascent of the Matterhorn",
      "d": "Roadmap and partnership concept for the 2015 anniversary. For the Hörnli hut, rebuilt at the time, the communication, the partnerships and the website. During the rebuild a base camp stood at 2,880 m.",
@@ -345,7 +345,7 @@ def page(t):
 </section>
 """
     # Werdegang
-    rows = "".join(f'<li><span class="year">{y}</span><span class="cv-what"><strong>{w}</strong>{d}</span></li>' for y, w, d in t["cv"])
+    rows = "".join(f'<li><span class="year">{y}</span><span class="cv-what"><strong>{w}</strong><span>{d}</span></span></li>' for y, w, d in t["cv"])
     s += f"""<section id="{i[2]}" class="cv-sec">
   <h2 class="sec-h">{t['h_cv']}</h2>
   <ol class="cv">{rows}</ol>
@@ -467,7 +467,7 @@ def body_html(b):
 td = T["de"]
 intro = [
     "Im August 2023 bin ich von meinem Zuhause in Zermatt zu meinen Wurzeln in Bern gefahren, über alle 124 offiziellen Schweizer Strassenpässe.",
-    "Mit durchschnittlich 88 Kilometern und 2'600 Höhenmetern pro Tag und fast fünf Stunden im Sattel war die Reise auch eine körperliche Herausforderung. Vor allem aber wollte ich die Schweiz, meine Heimat, auf eine neue Weise kennenlernen. Unterwegs habe ich jeden Tag aufgeschrieben, was ich erlebt habe.",
+    "Mit durchschnittlich 88 Kilometern und 2’600 Höhenmetern pro Tag und fast fünf Stunden im Sattel war die Reise auch eine körperliche Herausforderung. Vor allem aber wollte ich die Schweiz, meine Heimat, auf eine neue Weise kennenlernen. Unterwegs habe ich jeden Tag aufgeschrieben, was ich erlebt habe.",
 ]
 cards = ""
 for n, x in enumerate(D, 1):

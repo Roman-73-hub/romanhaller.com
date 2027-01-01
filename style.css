@@ -1,8 +1,11 @@
+/* Schrift: Helvetica Neue, sonst Arial. Halbfett wird auf Windows zu Arial Bold statt zu Normal. */
+@font-face{font-family:"Grotesk";font-weight:400;src:local("HelveticaNeue"),local("Helvetica Neue"),local("ArialMT"),local("Arial")}
+@font-face{font-family:"Grotesk";font-weight:500;src:local("HelveticaNeue-Medium"),local("Helvetica Neue Medium"),local("Arial-BoldMT"),local("Arial Bold")}
 :root{
   --paper:#FFFFFF; --ink:#231F20; --granite:#5E6166; --mist:#EEF0EF; --cobalt:#1F50B2;
   --gut:clamp(20px,5vw,80px);
-  --space:clamp(96px,13vw,200px);
-  --f:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --space:clamp(88px,10vw,176px);
+  --f:"Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;
 }
 :root{--t-h1:clamp(40px,5.6vw,92px);--t-h1s:clamp(32px,3.6vw,56px);--t-h2:clamp(26px,2.4vw,38px);--t-lead:clamp(24px,2.7vw,42px);--t-lead2:clamp(19px,1.6vw,24px);--t-h3:clamp(19px,1.5vw,22px);--t-body:18px;--t-small:16px;--t-meta:14px}
 @media (max-width:600px){:root{--t-body:17px;--t-small:15px;--t-lead:23px}}
@@ -219,5 +222,136 @@ p{margin:0 0 1em}
   .cv li,.diary .cv li{grid-template-columns:1fr;gap:4px}
   .work-pair .work-pics{grid-template-columns:1fr}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-name span{animation:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-name span{animation:none;text-indent:0}}
 @media print{.top,.foot{display:none}.arm{background:none;color:var(--ink)}}
+
+/* ------------------------------------------------------------------
+   Feinschliff 2027
+   Fünf Schriftgrössen (14, 18, 24, 40, 92), zwei Schnitte (400, 500),
+   vier Achsen im 12er-Raster (Spalten 1, 4, 7, 10), Text oben bündig.
+   ------------------------------------------------------------------ */
+:root{--t-h1:clamp(40px,5.6vw,92px);--t-h2:clamp(26px,2.5vw,40px);--t-h1s:var(--t-h2);--t-lead:var(--t-h2);--t-lead2:clamp(20px,1.5vw,24px);--t-h3:18px;--t-body:18px;--t-small:18px;--t-meta:14px}
+body{line-height:1.5}
+figcaption{font-size:var(--t-meta);line-height:1.4}
+.sec-h,.origin-text h1,.origin-text h2,.arm h2,.diary-hero h1{text-indent:-.03em}
+.year,.lang{letter-spacing:0}
+.top,.place{font-size:var(--t-meta)}
+.hero-name{text-indent:-.07em}
+.hero-name span{animation:none;text-indent:0}
+.hero-half+.hero-half .place{left:12px}
+
+.btn{margin-top:8px;padding:0 0 3px;border-radius:0;background:none;color:inherit;border-bottom:1px solid currentColor;font-size:var(--t-body);line-height:1.4}
+.btn::after{content:"\00a0→"}
+.btn:hover{background:none;color:var(--cobalt)}
+.arm .btn:hover{color:var(--paper);opacity:.7}
+
+.statement,.velo-lead{font-weight:400;line-height:1.25;letter-spacing:-.01em}
+.statement{grid-column:1/11;max-width:25em}
+.statement2{grid-column:1/6;align-self:start;color:var(--ink);line-height:1.4}
+.origin{align-items:start}
+.origin{padding:0 var(--gut) var(--space)}
+.origin-img{grid-column:1/7;margin-left:calc(var(--gut) * -1)}
+.origin-text{grid-column:7/13;padding-left:0}
+.origin-text p{line-height:1.5;max-width:33em}
+.origin-text h2,.origin-text h1{margin-top:-.12em}
+.origin-text p.z-sub{line-height:1.15;color:var(--ink)}
+.z-origin .origin-text p.z-origin-lead{line-height:1.4;color:var(--ink);max-width:28em}
+
+.work{align-items:start}
+.work h3{line-height:1.1;margin-bottom:20px}
+.work-text p:not(.year){line-height:1.5}
+.work-wide .work-pics{grid-column:1/10}
+.work-wide .work-text{grid-column:10/13}
+.work-wide-r .work-pics{grid-column:4/13}
+.work-wide-r .work-text{grid-column:1/4}
+.work-pair .work-pics{grid-column:1/13}
+.work-pair .work-text{grid-column:1/13;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;margin-top:32px}
+.work-pair .work-text .year{grid-column:1/2;margin:0}
+.work-pair .work-text h3{grid-column:2/3;margin:-.1em 0 0}
+.work-pair .work-text p:not(.year){grid-column:3/5;max-width:33em;margin:0}
+.work-trio .work-text{grid-column:1/4;position:static}
+.work-trio .work-pics{grid-column:4/13;grid-template-columns:repeat(3,minmax(0,1fr))}
+.work-trio .t-a{grid-column:1/4}
+.work-trio .t-c{grid-column:1/3;order:1}
+.work-trio .t-b{grid-column:3/4;order:2;display:flex;flex-direction:column}
+.work-trio .t-b img{aspect-ratio:auto;flex:1 1 0;min-height:0}
+.work-trio .t-c img{aspect-ratio:3/2}
+.more-h{grid-column:1/7}
+.more-grid{grid-column:7/13;gap:24px}
+.more-item p:not(.year){color:var(--ink);line-height:1.5}
+.more-item h3{letter-spacing:0;line-height:1.35;margin-bottom:8px}
+
+.cv,.rides{display:block;max-width:none}
+.cv li,.diary .cv li,.rides li{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px;padding:11px 0 13px;border-top:1px solid var(--ink);font-size:var(--t-body);line-height:1.4}
+.cv .year,.rides li .year{margin:0;grid-row:auto;font-size:var(--t-body);color:var(--ink)}
+.cv-what{grid-column:2/5;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 24px;font-size:var(--t-body);line-height:1.4;color:var(--ink)}
+.cv-what strong{grid-column:1/2;margin:0;font-size:var(--t-body)}
+.cv-what{--r:2/4}
+.cv-what strong+*{grid-column:var(--r)}
+.diary .cv-what strong{grid-column:1/3}
+p{text-wrap:pretty}
+.z-serie-hero .origin-text .back{font-size:var(--t-meta)}
+.rides strong{grid-column:2/3}
+.rides span:last-child{grid-column:3/5;color:var(--ink)}
+
+.arm h2{margin-bottom:clamp(40px,5vw,80px)}
+.arm-text{grid-column:7/13}
+.arm-text p{line-height:1.4;color:var(--paper);max-width:28em}
+
+.velo-lead{grid-column:1/11}
+.num{font-size:var(--t-h1);letter-spacing:-.025em;text-indent:-.04em}
+.lbl{color:var(--ink)}
+.mosaic{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 24px;columns:auto}
+.mosaic figure{margin:0}
+.mosaic img[src*="roubaix"]{object-position:0 50%}
+.mosaic img{aspect-ratio:3/4;object-fit:cover}
+.velo-foot>div:first-child{grid-column:1/13}
+.velo-foot>div:last-child{grid-column:7/13;margin-top:clamp(40px,5vw,80px)}
+
+.contact{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px}
+.contact>*{grid-column:7/13}
+.contact .sec-h{grid-column:1/7;grid-row:1/5;margin:0}
+.contact-lead{color:var(--ink);margin-bottom:8px}
+.mail{font-size:var(--t-h2);letter-spacing:-.015em;margin:0 0 32px}
+.foot{background:none;border-top:1px solid var(--ink);margin:0 var(--gut);padding:16px 0 48px;color:var(--ink)}
+
+.day-img{grid-column:1/7}
+.day-text .prose p{line-height:1.5}
+.day-text h1{line-height:1.1;margin-top:-.12em}
+.days{gap:48px 24px}
+
+@media (max-width:900px){
+  .origin-text,.work-text{padding-top:0}
+  .origin{padding:0 0 var(--space)}
+  .origin-img{margin-left:0}
+  .origin-text{padding:32px var(--gut) 0}
+  .work-text,.work-pair .work-text{margin-top:20px}
+  .work-pair .work-text{display:block}
+  .work-pair .work-text .year{margin-bottom:10px}
+  .work-pair .work-text h3{margin-bottom:20px}
+  .more-grid{grid-template-columns:1fr;gap:32px}
+  .mosaic{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}
+  .contact{display:block}
+  .contact .sec-h{margin-bottom:28px}
+  .cv-what{display:block}
+  .cv-what strong{display:block}
+  .cv li,.diary .cv li,.rides li{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .rides strong,.rides span:last-child{grid-column:2/5}
+  .rides li .year{grid-row:1/3}
+  .velo-foot>div+div{margin-top:40px}
+}
+@media (max-width:600px){
+  :root{--t-body:17px;--t-small:17px;--t-h3:17px;--t-lead:26px}
+  .hero-half+.hero-half .place{left:var(--gut)}
+  .cv li,.diary .cv li,.rides li{grid-template-columns:96px 1fr;gap:0 12px}
+  .cv-what,.rides strong,.rides span:last-child{grid-column:2/3}
+  .cv .year{white-space:nowrap}
+  .diary .cv li{display:block}
+  .diary .cv .year{display:block;font-size:var(--t-meta);margin-bottom:2px}
+  .work-trio .work-pics{grid-template-columns:1fr 1fr}
+  .work-trio .t-a{grid-column:1/3}
+  .work-trio .t-b{grid-column:1/2;order:0}
+  .work-trio .t-b{display:block}
+  .work-trio .t-c{grid-column:2/3}
+  .work-trio .t-c img,.work-trio .t-b img{aspect-ratio:3/2}
+}

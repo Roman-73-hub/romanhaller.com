@@ -227,7 +227,7 @@ p{margin:0 0 1em}
 
 /* ------------------------------------------------------------------
    Feinschliff 2027
-   Fünf Schriftgrössen (14, 18, 24, 40, 92), zwei Schnitte (400, 500),
+   Vier Schriftgrössen, zwei Schnitte (400, 500): siehe Abschnitt am Schluss,
    vier Achsen im 12er-Raster (Spalten 1, 4, 7, 10), Text oben bündig.
    ------------------------------------------------------------------ */
 :root{--t-h1:clamp(40px,5.6vw,92px);--t-h2:clamp(26px,2.5vw,40px);--t-h1s:var(--t-h2);--t-lead:var(--t-h2);--t-lead2:clamp(20px,1.5vw,24px);--t-h3:18px;--t-body:18px;--t-small:18px;--t-meta:14px}
@@ -355,3 +355,29 @@ p{text-wrap:pretty}
   .work-trio .t-c{grid-column:2/3}
   .work-trio .t-c img,.work-trio .t-b img{aspect-ratio:3/2}
 }
+
+/* ------------------------------------------------------------------
+   Schriftgrössen: eine Aufgabe, eine Grösse
+   14  Navigation, Legenden, Fusszeile
+   20  aller Lauftext, Jahreszahlen, Tabellen, Links
+   32  Einleitung, Untertitel, Projekttitel, E-Mail
+   64  Abschnittstitel und Zahlen
+   ------------------------------------------------------------------ */
+:root{--t-h1:clamp(38px,4vw,64px);--t-h2:clamp(25px,2vw,32px);--t-lead:var(--t-h2);--t-h1s:var(--t-h2);--t-lead2:var(--t-body);--t-body:clamp(17px,1.25vw,20px);--t-small:var(--t-body);--t-h3:var(--t-body);--t-meta:14px}
+.statement,.velo-lead{font-size:var(--t-h2);line-height:1.3;max-width:30em}
+.statement{margin-bottom:clamp(40px,5vw,80px)}
+.statement2,.contact-lead,.arm-text p,.diary-hero .velo-lead,.origin-text p,.z-origin .origin-text p.z-origin-lead,.work-text p:not(.year),.more-item p:not(.year),.day-text .prose p,.links,.mountain,.btn{font-size:var(--t-body);line-height:1.5}
+.origin-text p,.z-origin .origin-text p.z-origin-lead,.arm-text p,.statement2,.diary-hero .velo-lead{max-width:32em}
+.origin-text h1,.origin-text h2,.arm h2,.diary-hero h1{margin-bottom:clamp(24px,2.5vw,40px)}
+.z-origin .origin-text h2,.z-origin .origin-text h1{margin-bottom:.15em}
+.origin-text p.z-sub{font-size:var(--t-h2);line-height:1.2;margin-bottom:clamp(24px,2.5vw,40px)}
+.sec-h{margin-bottom:clamp(36px,4vw,64px)}
+.work-text .year,.more-item .year{font-size:var(--t-body);line-height:1.5;margin:0 0 4px;color:var(--ink)}
+.work h3{line-height:1.15;margin-bottom:16px}
+.origin-text .back,.z-serie-hero .origin-text .back,.note{font-size:var(--t-meta)}
+.origin-text .note,.z-serie-hero .origin-text .note{font-size:var(--t-body);color:var(--ink);margin-top:0}
+@media (min-width:901px){
+  .work-pair .work-text{align-items:first baseline}
+  .work-pair .work-text h3,.work-pair .work-text .year{margin:0}
+}
+@media (max-width:600px){:root{--t-body:17px;--t-small:17px;--t-h3:17px;--t-lead:25px;--t-h2:25px}}

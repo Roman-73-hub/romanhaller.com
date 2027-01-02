@@ -9,7 +9,7 @@ BASE = "https://www.romanhaller.com"
 DIARY = os.environ.get("DIARY", os.path.join(HERE, "tagebuch.json"))
 if not os.path.exists(DIARY):
     DIARY = "/home/claude/diary/tagebuch.json"
-CSS_V = "42"
+CSS_V = "43"
 
 def size(name, w):
     return Image.open(f"{OUT}/img/{name}-{w}.jpg").size
@@ -78,7 +78,7 @@ T = {
     ("2020", "IMD Lausanne", "Executive MBA"),
     ("seit 2024", "Quant AG, Flims", "Business Associate auf Mandatsbasis"),
   ],
-  "h_today": "ARM – Private Office",
+  "h_today": "ARM – Private Office",
   "today": [
     "Mit ARM (Arm AG, Zermatt) verbinde ich Investoren, Entwickler, Betreiber und öffentliche Institutionen, in der Schweiz und international. Im Zentrum stehen bewirtschaftete Immobilien: Hotels und Resorts, Serviced Apartments und bewirtschaftete Wohnungen, Branded Residences, Workation und gemischt genutzte Areale. Dazu kommen Standort- und Destinationsentwicklung.",
   ],
@@ -170,7 +170,7 @@ T = {
     ("2020", "IMD Lausanne", "Executive MBA"),
     ("since 2024", "Quant AG, Flims", "Business associate on a mandate basis"),
   ],
-  "h_today": "ARM – Private Office",
+  "h_today": "ARM – Private Office",
   "today": [
     "With ARM (Arm AG, Zermatt) I bring together investors, developers, operators and public institutions, in Switzerland and internationally. The focus is on managed real estate: hotels and resorts, serviced apartments and managed residences, branded residences, workation and mixed-use sites, as well as location and destination development.",
   ],
@@ -292,9 +292,8 @@ def page(t):
   <h1 class="hero-name"><span>Roman</span> <span>Haller</span></h1>
 </section>
 <section class="intro">
-  <p class="statement">{t['statement']}</p>
-  <p class="statement2">{t['statement2']}</p>
-  <figure class="intro-portrait">{img('portrait', t['portrait_alt'], '(min-width: 900px) 55vw, 100vw')}</figure>
+  <div class="intro-text"><p class="statement">{t['statement']}</p><p class="statement2">{t['statement2']}</p></div>
+  <figure class="intro-portrait">{img('portrait', t['portrait_alt'], '(min-width: 900px) 40vw, 130vw')}</figure>
 </section>
 """
     # ARM
@@ -306,21 +305,23 @@ def page(t):
 """
     # Zermatt-Serie
     s += f"""<section id="zermatt" class="origin z-origin">
-  <figure class="origin-img">{img('zermatt-reckziegel', t['z_alt'], '(min-width: 900px) 55vw, 100vw')}<figcaption>{t['z_alt']}</figcaption></figure>
-  <div class="origin-text"><h2>{t['z_h']}</h2><p class="z-sub">{t['z_sub']}</p><p class="z-origin-lead">{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="{t['z_href']}">{t['z_cta']}</a></p></div>
+  <h2>{t['z_h']}</h2>
+  <div class="origin-text"><p class="z-sub">{t['z_sub']}</p><p class="z-origin-lead">{t['z_lead']}</p><p>{t['z_text']}</p><p><a class="btn btn-ink" href="{t['z_href']}">{t['z_cta']}</a></p></div>
+  <figure class="origin-img">{img('zermatt-reckziegel', t['z_alt'], '(min-width: 900px) 72vw, 100vw')}<figcaption>{t['z_alt']}</figcaption></figure>
 </section>
 """
     # Herkunft
     paras = "".join(f"<p>{p}</p>" for p in t["origin"])
     s += f"""<section id="{i[0]}" class="origin">
-  <figure class="origin-img">{img('hobelbank', t['cap_hobel'], '(min-width: 900px) 55vw, 100vw')}<figcaption>{t['cap_hobel']}</figcaption></figure>
-  <div class="origin-text"><h2>{t['h_origin']}</h2>{paras}</div>
+  <h2>{t['h_origin']}</h2>
+  <div class="origin-text">{paras}</div>
+  <figure class="origin-img">{img('hobelbank', t['cap_hobel'], '(min-width: 900px) 72vw, 100vw')}<figcaption>{t['cap_hobel']}</figcaption></figure>
 </section>
 """
     # Arbeiten
     items = ""
     for n, w in enumerate(t["work"]):
-        text = f'<div class="work-text"><p class="year">{w["y"]}</p><h3>{w["t"]}</h3><p>{w["d"]}</p></div>'
+        text = f'<div class="work-head"><p class="year">{w["y"]}</p><h3>{w["t"]}</h3></div><div class="work-text"><p>{w["d"]}</p></div>'
         if w["layout"] == "pair":
             pics = '<div class="work-pics pair">' + "".join(fig(a, b, "(min-width: 900px) 34vw, 100vw") for a, b in w["imgs"]) + "</div>"
         elif w["layout"] == "trio":
@@ -330,7 +331,7 @@ def page(t):
                     + "".join(fig(x, y, "(min-width: 900px) 24vw, 50vw", "t-d") for x, y in a[3:]) + "</div>")
         else:
             pics = '<div class="work-pics single">' + fig(w["imgs"][0][0], w["imgs"][0][1], "(min-width: 900px) 72vw, 100vw") + "</div>"
-        items += f'<article class="work work-{w["layout"]}">{pics}{text}</article>\n'
+        items += f'<article class="work work-{w["layout"]}">{text}{pics}</article>\n'
     s += f"""<section id="{i[1]}" class="works">
   <h2 class="sec-h">{t['h_work']}</h2>
   {items}
@@ -350,10 +351,9 @@ def page(t):
     s += f"""<section id="{i[4]}" class="velo">
   <div class="velo-head">
     <h2 class="sec-h">{t['h_velo']}</h2>
-    <p class="velo-lead">{t['velo_lead']}</p>
+    <div class="velo-text"><p class="velo-lead">{t['velo_lead']}</p><p><a class="btn btn-ink" href="/124-paesse/">{t['diary']}</a></p></div>
   </div>
   <div class="stats">{stats}</div>
-  <p class="velo-cta"><a class="btn btn-ink" href="/124-paesse/">{t['diary']}</a></p>
   <div class="mosaic">{mos}</div>
   <div class="velo-foot">
     <div><h3 class="more-h">{t['rides_h']}</h3><ul class="rides">{rides}</ul></div>

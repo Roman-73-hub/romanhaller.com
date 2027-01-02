@@ -387,3 +387,84 @@ p{text-wrap:pretty}
 .work-trio .t-d img{aspect-ratio:3/2;object-fit:cover}
 @media (max-width:600px){.work-trio .t-d:last-child{grid-column:1/3}}
 .arm+.z-origin{padding-top:var(--space)}
+
+/* ------------------------------------------------------------------
+   Startseite: ein Raster, eine Regel
+   Titel links (Spalten 1 bis 3), Inhalt rechts (ab Spalte 4).
+   Text läuft über sechs Spalten, Bilder über neun, sechs oder drei.
+   Schrift: 14 Legende, 18 Text, 24 Einleitung und Projekt, 40 Abschnitt.
+   ------------------------------------------------------------------ */
+:root{--t-h1:clamp(32px,2.8vw,52px);--t-h2:clamp(22px,1.7vw,32px);--t-h1s:var(--t-h1);--t-lead:var(--t-h2)}
+.home{--space:clamp(72px,8vw,144px);--row:clamp(28px,2.8vw,48px)}
+.home .hero-name{font-size:clamp(52px,8vw,152px);letter-spacing:-.03em;text-indent:-.06em}
+.home h2{letter-spacing:-.02em;line-height:1.1;text-indent:-.03em;margin:0}
+.home h3{letter-spacing:-.01em;line-height:1.2}
+.home main>section:not(.hero){padding:var(--space) var(--gut) 0}
+.home main>section.arm,.home main>section.cv-sec{margin-top:var(--space);padding-bottom:var(--space)}
+.home main>section.contact{padding-bottom:var(--space)}
+.home .intro,.home .arm,.home .origin,.home .work,.home .velo-head,.home .contact{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:0 24px;align-items:first baseline}
+.home .arm h2,.home .origin h2,.home .velo-head h2,.home .contact h2,.home .work-head{grid-column:1/4;grid-row:1}
+.home .arm-text,.home .origin-text,.home .work-text,.home .velo-text{grid-column:4/10;grid-row:1;padding:0;margin:0}
+.home .origin-img,.home .work .work-pics{grid-column:4/13;grid-row:2;margin:var(--row) 0 0}
+.home .origin-img figcaption,.home .work-pics figcaption{padding:0}
+.home .origin-img img{aspect-ratio:3/2;object-fit:cover}
+.home .z-origin .origin-img img{object-position:50% 62%}
+.home :is(.arm-text,.origin-text,.work-text,.velo-text,.intro-text) p{max-width:none}
+.home :is(.arm-text,.origin-text,.work-text,.velo-text,.intro-text)>p:last-child{margin-bottom:0}
+.home .statement,.home .velo-lead,.home .arm-text p:first-child,.home .origin-text p.z-sub{font-size:var(--t-h2);line-height:1.35;letter-spacing:-.01em;margin:0 0 1em}
+.home .arm-text,.home .velo-text{grid-column:4/12}
+
+.home .intro{align-items:start}
+.home .intro-portrait{grid-column:1/4;grid-row:1;margin:0}
+.home .intro-portrait img{aspect-ratio:4/5;object-position:64% 50%}
+.home .intro-text{grid-column:4/12;grid-row:1;margin-top:-.35em}
+.home .statement2{margin:0}
+
+.home .works .sec-h,.home .cv-sec .sec-h{margin:0 0 var(--row)}
+.home .work{border-top:1px solid var(--ink);padding-top:14px;margin:0 0 var(--space)}
+.home .work:last-of-type{margin-bottom:0}
+.home .work-head .year{margin:0 0 2px}
+.home .work-head h3{margin:0;padding-right:12px}
+.home .work-trio .work-pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+
+.home .stats{margin:var(--row) 0 0}
+.home .lbl{margin-top:4px}
+.home .mosaic{margin-top:var(--row)}
+.home .velo-foot{margin-top:var(--space)}
+.home .velo-foot .more-h{margin-bottom:12px}
+.home .velo-foot>div:last-child{grid-column:4/13;margin-top:var(--row)}
+.home .mail{margin:0 0 20px}
+.home .contact>*{grid-column:4/13}
+.home .contact .sec-h{grid-column:1/4;grid-row:1}
+.home .contact-lead{margin:0 0 4px}
+.home .foot{margin-top:0}
+
+@media (max-width:900px){
+  .home .intro,.home .arm,.home .origin,.home .work,.home .velo-head,.home .contact{display:block}
+  .home .arm h2,.home .origin h2,.home .velo-head h2,.home .contact h2{margin:0 0 20px}
+  .home .work .work-pics,.home .origin-img{margin:28px 0 0 !important}
+  .home .work-pics figcaption{padding:0 !important}
+  .home .work-head h3{margin-bottom:16px}
+  .home .intro-text{margin:0}
+  .home .intro-portrait{margin:36px 0 0}
+  .home .intro-portrait img{aspect-ratio:1/1;object-position:70% 50%}
+  .home .velo-foot>div+div{margin-top:36px}
+}
+@media (max-width:600px){
+  .home .work-trio .work-pics{grid-template-columns:1fr 1fr;gap:20px 12px}
+  .home .work-trio .t-a,.home .work-trio .t-d:last-child{grid-column:1/3}
+  .home .work-trio .t-b,.home .work-trio .t-c{grid-column:auto;display:block}
+  .home .work-trio .t-b img{aspect-ratio:3/2;height:auto}
+  .home .stats{row-gap:24px}
+}
+.home .origin h2{font-size:var(--t-h1);font-weight:500}
+.home .work-head .year{font-size:var(--t-body);line-height:1.5;color:var(--ink)}
+.home .origin-img{grid-column:4/10}
+.home .z-origin .origin-img img{aspect-ratio:1/1;object-position:50% 50%}
+.home .stats{margin-top:calc(var(--row)*1.6)}
+.home .z-origin .origin-text p.z-origin-lead{max-width:none}
+.home h2{text-indent:0;margin-left:-.03em}
+@media (min-width:601px){
+  .home .hero-name{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;text-indent:0}
+  .home .hero-name span{text-indent:-.06em}
+}
